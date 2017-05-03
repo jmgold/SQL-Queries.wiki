@@ -1,3 +1,4 @@
+This is my attempt to organize my various queries, updated as time allows.
 
 ## Queries for use with python automation script
 
