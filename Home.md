@@ -1,11 +1,28 @@
 This is my attempt to organize my various queries, updated as time allows.
 
+## Clean up reports
+* [Bibs With Duplicate Non-Repeating Fields](https://github.com/jmgold/SQL-Queries/blob/master/records%20with%20duplicate%20non-repeating%20fields.sql)
+* [Course Reserves Items Off Reserve](https://github.com/jmgold/SQL-Queries/blob/master/course%20reserve%20items%20off%20reserve.sql)
+* [Duplicate Axis 360 Records](https://github.com/jmgold/SQL-Queries/blob/master/duplicate%20Axis%20360%20records%20records.sql)
+* [Duplicate Bib Records (By Index)](https://github.com/jmgold/SQL-Queries/blob/master/duplicate%20records%20by%20index%20i.sql)
+* [Duplicate Patron Records (by Name)](https://github.com/jmgold/SQL-Queries/blob/master/duplicate%20patron%20records.sql)
+* [Holds on Unavailable Titles](https://github.com/jmgold/SQL-Queries/blob/master/Unavailable%20holds.sql)
+* [Items Without Parents](https://github.com/jmgold/SQL-Queries/blob/master/items%20without%20parents.sql)
+* [Old Order Records](https://github.com/jmgold/SQL-Queries/blob/master/Old%20Order%20Records.sql)
+* [On the Fly Records](https://github.com/jmgold/SQL-Queries/blob/master/on%20the%20fly%20records.sql)
+* [Orders On Hold](https://github.com/jmgold/SQL-Queries/blob/master/orders%20on%20hold.sql)
+* [Order Records Outside of Scopes (Downloaded Without Grid)](https://github.com/jmgold/SQL-Queries/blob/master/order%20records%20without%20grids.sql)
+* [Unused iTypes](https://github.com/jmgold/SQL-Queries/blob/master/Unused%20itypes.sql)
+* [unused pTypes](https://github.com/jmgold/SQL-Queries/blob/master/Unused%20ptypes.sql)
+* [Volume Fields That Should Not Be Used](https://github.com/jmgold/SQL-Queries/blob/master/volume%20field%20problems.sql)
+
 ## Collection Development Queries
 * [Item](https://github.com/jmgold/SQL-Queries/blob/master/collection%20dev%20item%20report.sql) / [Order](https://github.com/jmgold/SQL-Queries/blob/master/collection%20dev%20order%20report.sql) Collection Development
     
     **NOTE** put results of two reports together by mattype columns
 * [Collection Development Item report with Relative totals (total circ version)](https://github.com/jmgold/SQL-Queries/blob/master/collection%20dev%20item%20report%20with%20relative%20totals.sql)
 * [Collection Development Item report with Relative Totals (YTD circ version)](https://github.com/jmgold/SQL-Queries/blob/master/collection%20dev%20item%20report%20with%20relative%20totals%20ytd.sql)
+* [Purchase Alert With Orders](https://github.com/jmgold/SQL-Queries/blob/master/purchase%20alert%20with%20orders.sql)
 
 ## Queries for use with python automation script
 
