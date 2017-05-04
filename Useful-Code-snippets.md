@@ -99,3 +99,11 @@ Code examples useful for query construction
           ELSE 1
         END
       ) = 0 -- The number of available items is 0
+
+###  Variable fields
+
+    FROM sierra_view.item_view as item
+    LEFT OUTER JOIN sierra_view.varfield AS call_num
+      ON item.id = call_num.record_id AND call_num.varfield_type_code = 'c'
+    LEFT OUTER JOIN sierra_view.varfield AS vol
+      ON item.id = vol.record_id AND vol.varfield_type_code = 'v'
