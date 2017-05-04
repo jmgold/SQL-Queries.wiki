@@ -4,6 +4,10 @@ Code examples useful for query construction
 
     string_agg(distinct(bib_record_location.location_code), ',')        AS "location code"
 
+### Concatenate multiple fields
+
+    patron_record_fullname.first_name || ' ' || patron_record_fullname.middle_name || ' ' || patron_record_fullname.last_name AS Name
+
 ### Convert code to label
 
     CASE
@@ -14,6 +18,9 @@ Code examples useful for query construction
         WHEN hold.status = 't' THEN 'In transit to pickup location'
         ELSE 'unexpected code '||hld.status
     END                                                     AS "Hold Status"
+### Convert id to record number
+
+    id2reckey(patron_view.id)||'a' AS pnumber
 
 ### Convert integer to numeric for accounting arithmetic
 
