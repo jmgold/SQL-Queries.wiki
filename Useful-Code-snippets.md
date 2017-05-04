@@ -4,6 +4,11 @@ Code examples useful for query construction
 
     round(cast (fund.appropriation-fund.expenditure as numeric (12,2))/100, 2) AS "CASH BALANCE"
 
+### Converting timestamps
+
+    date(order_date_gmt)
+    date_part('year', order_date_gmt)
+
 ### Pull out Juv/YA Age Level from Location code
 
     CASE
