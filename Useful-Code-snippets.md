@@ -1,5 +1,9 @@
 Code examples useful for query construction
 
+### Aggregate multi fields
+
+    string_agg(distinct(bib_record_location.location_code), ',')                           AS "location code"
+
 ### Convert integer to numeric for accounting arithmetic
 
     round(cast (fund.appropriation-fund.expenditure as numeric (12,2))/100, 2) AS "CASH BALANCE"
@@ -8,6 +12,10 @@ Code examples useful for query construction
 
     date(order_date_gmt)
     date_part('year', order_date_gmt)
+
+### Encore URL
+
+    'http://find.minlib.net/iii/encore/record/C__Rb'||bv.record_num   AS "URL"
 
 ### Join attached record types together
     FROM
