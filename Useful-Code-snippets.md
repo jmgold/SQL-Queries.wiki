@@ -66,11 +66,18 @@ Code examples useful for query construction
 ### Relative total
     round(cast(count (*) as numeric (12,2)) / ((select cast(count (*)as numeric (12,2)) from sierra_view.item_view where location_code LIKE 'nee%')), 6) as relative_item_total
 
+### Temp Table to compare two result sets
+
+    DROP TABLE IF EXISTS mvhdholds;
+    CREATE TEMP TABLE mvhdholds AS
+    SELECT *
+    FROM Sierra_view.item_view;
+
 ### Turnover rate
 
     round(cast(SUM(item_view.year_to_date_checkout_total) as numeric (12,2))/cast(count (bib_record_item_record_link.id) as numeric (12,2)), 2) as "turnover"
 
-### Unavailable Items
+### Unavailable items
 
     HAVING
       SUM(
