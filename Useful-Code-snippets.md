@@ -4,6 +4,17 @@ Code examples useful for query construction
 
     string_agg(distinct(bib_record_location.location_code), ',')        AS "location code"
 
+### Convert code to label
+
+    CASE
+        WHEN hold.status = '0' THEN 'On hold'
+        WHEN hold.status = 'b' THEN 'Bib hold ready for pickup'
+        WHEN hold.status = 'j' THEN 'Volume hold ready for pickup'
+        WHEN hold.status = 'i' THEN 'Item hold ready for pickup'
+        WHEN hold.status = 't' THEN 'In transit to pickup location'
+        ELSE 'unexpected code '||hld.status
+    END                                                     AS "Hold Status"
+
 ### Convert integer to numeric for accounting arithmetic
 
     round(cast (fund.appropriation-fund.expenditure as numeric (12,2))/100, 2) AS "CASH BALANCE"
