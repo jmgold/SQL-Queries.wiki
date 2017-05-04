@@ -69,14 +69,8 @@ Code examples useful for query construction
 ### Review file query
 
     FROM
-    sierra_view.bool_set,
-    sierra_view.bib_view,
-    sierra_view.bool_info
-    WHERE
-    bool_set.bool_info_id =
-    bool_info.id AND
-    bib_view.id = bool_set.record_metadata_id AND
-    bool_info.id = '[review file #]';
+    sierra_view.bib_view as b 
+    JOIN sierra_view.bool_set as sb ON b.id = sb.record_metadata_id AND sb.bool_info_id = '[review file #]'
 
 ### Temp Table to compare two result sets
 
