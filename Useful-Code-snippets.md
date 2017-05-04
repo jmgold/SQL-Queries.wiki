@@ -40,6 +40,10 @@ Code examples useful for query construction
         ON
         bilink.item_record_id = iv.id 
 
+### Location codes belong to a location
+
+    location_code LIKE 'nee%'
+
 ### Pull out Juv/YA Age Level from Location code
 
     CASE
@@ -47,6 +51,9 @@ Code examples useful for query construction
 	WHEN SUBSTRING(item_view.location_code,4,1)='y' THEN 'YA'
 	Else 'Adult'
 	END AS "Age level"
+
+### Relative total
+    round(cast(count (*) as numeric (12,2)) / ((select cast(count (*)as numeric (12,2)) from sierra_view.item_view where location_code LIKE 'nee%')), 6) as relative_item_total
 
 ### Turnover rate
 
