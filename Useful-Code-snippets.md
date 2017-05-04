@@ -66,6 +66,18 @@ Code examples useful for query construction
 ### Relative total
     round(cast(count (*) as numeric (12,2)) / ((select cast(count (*)as numeric (12,2)) from sierra_view.item_view where location_code LIKE 'nee%')), 6) as relative_item_total
 
+### Review file query
+
+    FROM
+    sierra_view.bool_set,
+    sierra_view.bib_view,
+    sierra_view.bool_info
+    WHERE
+    bool_set.bool_info_id =
+    bool_info.id AND
+    bib_view.id = bool_set.record_metadata_id AND
+    bool_info.id = '[review file #]';
+
 ### Temp Table to compare two result sets
 
     DROP TABLE IF EXISTS mvhdholds;
