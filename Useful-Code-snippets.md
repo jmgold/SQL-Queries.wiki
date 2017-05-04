@@ -51,3 +51,20 @@ Code examples useful for query construction
 ### Turnover rate
 
     round(cast(SUM(item_view.year_to_date_checkout_total) as numeric (12,2))/cast(count (bib_record_item_record_link.id) as numeric (12,2)), 2) as "turnover"
+
+### Unavailable Items
+
+    HAVING
+      SUM(
+        CASE
+          WHEN s2_i.item_status_code = '$' THEN 0 -- Lost and Paid
+          WHEN s2_i.item_status_code = 'd' THEN 0 -- Damaged
+          WHEN s2_i.item_status_code = 'e' THEN 0 -- e-resource
+          WHEN s2_i.item_status_code = 'm' THEN 0 -- Missing
+          WHEN s2_i.item_status_code = 'n' THEN 0 -- Billed
+          WHEN s2_i.item_status_code = 'o' THEN 0 -- Library Use Only
+          WHEN s2_i.item_status_code = 'w' THEN 0 -- Withdrawn
+          WHEN s2_i.item_status_code = 'z' THEN 0 -- Claims Returned
+          ELSE 1
+        END
+      ) = 0 -- The number of available items is 0
