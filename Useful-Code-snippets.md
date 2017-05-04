@@ -58,6 +58,10 @@ Code examples useful for query construction
 	WHEN SUBSTRING(item_view.location_code,4,1)='y' THEN 'YA'
 	Else 'Adult'
 	END AS "Age level"
+### Relative date limit
+
+    WHERE
+    item_view.record_creation_date_gmt < (localtimestamp - interval '60 days')
 
 ### Relative total
     round(cast(count (*) as numeric (12,2)) / ((select cast(count (*)as numeric (12,2)) from sierra_view.item_view where location_code LIKE 'nee%')), 6) as relative_item_total
