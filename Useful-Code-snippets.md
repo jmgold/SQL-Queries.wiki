@@ -2,7 +2,7 @@ Code examples useful for query construction
 
 ### Aggregate multi fields
 
-    string_agg(distinct(bib_record_location.location_code), ',')                           AS "location code"
+    string_agg(distinct(bib_record_location.location_code), ',')        AS "location code"
 
 ### Convert integer to numeric for accounting arithmetic
 
