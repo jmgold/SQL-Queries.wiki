@@ -30,5 +30,6 @@ This is my attempt to organize my various queries, updated as time allows.
 
     **NOTE** Script developed by Gem Stone Logan and presented at 2017 IUG conference
 * [Order Records Without Grids](https://github.com/jmgold/SQL-Queries/blob/master/order%20records%20without%20grids.sql)
+* [Purchase Alert](https://github.com/jmgold/SQL-Queries/blob/master/purchase%20alert%20with%20orders.sql)
 * [Volume Field Problems](https://github.com/jmgold/SQL-Queries/blob/master/volume%20field%20problems.sql)
 * [Weekly Brief Find Rate](https://github.com/jmgold/SQL-Queries/blob/master/weekly%20brief%20find%20rate.sql)
