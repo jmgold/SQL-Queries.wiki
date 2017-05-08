@@ -4,6 +4,29 @@ Code examples useful for query construction
 
     string_agg(distinct(bib_record_location.location_code), ',')        AS "location code"
 
+### Calculate check digit
+
+    SELECT
+    md.record_type_code||md.record_num||
+    COALESCE(
+        CAST(
+            NULLIF(
+            (
+                ( md.record_num % 10 ) * 2 +
+                ( md.record_num / 10 % 10 ) * 3 +
+                ( md.record_num / 100 % 10 ) * 4 +
+                ( md.record_num / 1000 % 10 ) * 5 +
+                ( md.record_num / 10000 % 10 ) * 6 +
+                ( md.record_num / 100000 % 10 ) * 7 +
+                ( md.record_num / 1000000 ) * 8
+             ) % 11,
+             10
+             )
+      AS CHAR(1)
+      ),
+      'x'
+     ) AS "Bib Number"
+
 ### Concatenate multiple fields
 
     patron_record_fullname.first_name || ' ' || patron_record_fullname.middle_name || ' ' || patron_record_fullname.last_name AS Name
