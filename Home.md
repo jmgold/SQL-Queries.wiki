@@ -24,6 +24,11 @@ This is my attempt to organize my various queries, updated as time allows.
 * [Collection Development Item report with Relative Totals (YTD circ version)](https://github.com/jmgold/SQL-Queries/blob/master/collection%20dev%20item%20report%20with%20relative%20totals%20ytd.sql)
 * [Purchase Alert With Orders](https://github.com/jmgold/SQL-Queries/blob/master/purchase%20alert%20with%20orders.sql)
 
+## Miscellaneous Reports
+* [ARIS Holdings By IType](https://github.com/jmgold/SQL-Queries/blob/master/aris%20holdings%20count%20by%20itype.sql)
+* [ARIS Holdings By MatType](https://github.com/jmgold/SQL-Queries/blob/master/aris%20holdings%20count.sql)
+* [Average Time to Pay Fine](https://github.com/jmgold/SQL-Queries/blob/master/Average%20time%20to%20pay%20fine.sql)
+
 ## Queries for use with python automation script
 
 * [Python Script Template](https://github.com/jmgold/SQL-Queries/blob/master/Python_script_template.py)
