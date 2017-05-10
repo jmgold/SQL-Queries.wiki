@@ -25,6 +25,7 @@ This is my attempt to organize my various queries, updated as time allows.
 * [Collection Development Item report with Relative totals (total circ version)](https://github.com/jmgold/SQL-Queries/blob/master/collection%20dev%20item%20report%20with%20relative%20totals.sql)
 * [Collection Development Item report with Relative Totals (YTD circ version)](https://github.com/jmgold/SQL-Queries/blob/master/collection%20dev%20item%20report%20with%20relative%20totals%20ytd.sql)
 * [Purchase Alert With Orders](https://github.com/jmgold/SQL-Queries/blob/master/purchase%20alert%20with%20orders.sql)
+* [Network-wide Stats Query On Review File[(https://github.com/jmgold/SQL-Queries/blob/master/review%20file%20location%20count.sql)
 
 ## Miscellaneous Reports
 * [ARIS Holdings By IType](https://github.com/jmgold/SQL-Queries/blob/master/aris%20holdings%20count%20by%20itype.sql)
@@ -34,6 +35,8 @@ This is my attempt to organize my various queries, updated as time allows.
 * [Count SCat Usage](https://github.com/jmgold/SQL-Queries/blob/master/count%20scat%20usage.sql)
 * [Fund Summary](https://github.com/jmgold/SQL-Queries/blob/master/fund%20summary.sql)
 * [Random Sampling of Records](https://github.com/jmgold/SQL-Queries/blob/master/random%20sampling%20of%20records.sql)
+* [Recent Circ Transactions By PNumber](https://github.com/jmgold/SQL-Queries/blob/master/recent%20circ%20transaction%20by%20pnumber.sql)
+* [User Permissions](https://github.com/jmgold/SQL-Queries/blob/master/user%20permissions.sql)
 
 ## Queries for use with python automation script
 * [Python Script Template](https://github.com/jmgold/SQL-Queries/blob/master/Python_script_template.py)
