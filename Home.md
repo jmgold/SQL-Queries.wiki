@@ -17,6 +17,8 @@ This is my attempt to organize my various queries, updated as time allows.
 * [Volume Fields That Should Not Be Used](https://github.com/jmgold/SQL-Queries/blob/master/volume%20field%20problems.sql)
 
 ## Collection Development Queries
+* [Average Age of Collection By Scat](https://github.com/jmgold/SQL-Queries/blob/master/average%20age%20by%20scat.sql)
+* [Bibs with duplicate copies] (https://github.com/jmgold/SQL-Queries/blob/master/bibs%20with%20multiple%20copies%20owned%20by%201%20library.sql)
 * [Item](https://github.com/jmgold/SQL-Queries/blob/master/collection%20dev%20item%20report.sql) / [Order](https://github.com/jmgold/SQL-Queries/blob/master/collection%20dev%20order%20report.sql) Collection Development
     
     **NOTE** put results of two reports together by mattype columns
@@ -28,9 +30,9 @@ This is my attempt to organize my various queries, updated as time allows.
 * [ARIS Holdings By IType](https://github.com/jmgold/SQL-Queries/blob/master/aris%20holdings%20count%20by%20itype.sql)
 * [ARIS Holdings By MatType](https://github.com/jmgold/SQL-Queries/blob/master/aris%20holdings%20count.sql)
 * [Average Time to Pay Fine](https://github.com/jmgold/SQL-Queries/blob/master/Average%20time%20to%20pay%20fine.sql)
+* [Bibs With Items Only Using 1 IType] (https://github.com/jmgold/SQL-Queries/blob/master/bibs%20with%20items%20in%20one%20itype%20but%20not%20others.sql)
 
 ## Queries for use with python automation script
-
 * [Python Script Template](https://github.com/jmgold/SQL-Queries/blob/master/Python_script_template.py)
 
     **NOTE** Script developed by Gem Stone Logan and presented at 2017 IUG conference
