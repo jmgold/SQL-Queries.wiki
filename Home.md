@@ -34,6 +34,7 @@ This is my attempt to organize my various queries, updated as time allows.
 * [Bibs With Items Only Using 1 IType](https://github.com/jmgold/SQL-Queries/blob/master/bibs%20with%20items%20in%20one%20itype%20but%20not%20others.sql)
 * [Count SCat Usage](https://github.com/jmgold/SQL-Queries/blob/master/count%20scat%20usage.sql)
 * [Fund Summary](https://github.com/jmgold/SQL-Queries/blob/master/fund%20summary.sql)
+* [Item Status Count](https://github.com/jmgold/SQL-Queries/blob/master/Item%20status%20count.sql)
 * [Random Sampling of Records](https://github.com/jmgold/SQL-Queries/blob/master/random%20sampling%20of%20records.sql)
 * [Recent Circ Transactions By PNumber](https://github.com/jmgold/SQL-Queries/blob/master/recent%20circ%20transaction%20by%20pnumber.sql)
 * [User Permissions](https://github.com/jmgold/SQL-Queries/blob/master/user%20permissions.sql)
