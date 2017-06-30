@@ -25,7 +25,7 @@ This is my attempt to organize my various queries, updated as time allows.
 * [Collection Development Item report with Relative totals (total circ version)](https://github.com/jmgold/SQL-Queries/blob/master/collection%20dev%20item%20report%20with%20relative%20totals.sql)
 * [Collection Development Item report with Relative Totals (YTD circ version)](https://github.com/jmgold/SQL-Queries/blob/master/collection%20dev%20item%20report%20with%20relative%20totals%20ytd.sql)
 * [Purchase Alert With Orders](https://github.com/jmgold/SQL-Queries/blob/master/purchase%20alert%20with%20orders.sql)
-* [Network-wide Stats Query On Review File[(https://github.com/jmgold/SQL-Queries/blob/master/review%20file%20location%20count.sql)
+* [Network-wide Stats Query On Review File](https://github.com/jmgold/SQL-Queries/blob/master/review%20file%20location%20count.sql)
 
 ## Miscellaneous Reports
 * [ARIS Holdings By IType](https://github.com/jmgold/SQL-Queries/blob/master/aris%20holdings%20count%20by%20itype.sql)
