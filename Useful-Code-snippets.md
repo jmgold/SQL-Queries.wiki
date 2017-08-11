@@ -86,6 +86,10 @@ Code examples useful for query construction
 
     'http://find.minlib.net/iii/encore/record/C__Rb'||bv.record_num   AS "URL"
 
+### Filter calculations
+
+    AVG(i.price) FILTER(WHERE i.price>'0')
+
 ### Join attached record types together
     FROM
         sierra_view.bib_view                              AS bv
@@ -102,6 +106,10 @@ Code examples useful for query construction
 
     location_code LIKE 'nee%'
 
+### Mode
+
+    MODE() WITHIN GROUP (order by i.price)
+
 ### Pull out Juv/YA Age Level from Location code
 
     CASE
@@ -109,6 +117,7 @@ Code examples useful for query construction
 	WHEN SUBSTRING(item_view.location_code,4,1)='y' THEN 'YA'
 	Else 'Adult'
 	END AS "Age level"
+
 ### Relative date limit
 
     WHERE
