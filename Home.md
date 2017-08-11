@@ -1,6 +1,7 @@
 This is my attempt to organize my various queries, updated as time allows.
 
 ## Clean up reports
+* [Bad Price Fields](https://github.com/jmgold/SQL-Queries/blob/master/Bad%20price%20fields.sql)
 * [Bibs With Duplicate Non-Repeating Fields](https://github.com/jmgold/SQL-Queries/blob/master/records%20with%20duplicate%20non-repeating%20fields.sql)
 * [Course Reserves Items Off Reserve](https://github.com/jmgold/SQL-Queries/blob/master/course%20reserve%20items%20off%20reserve.sql)
 * [Duplicate Axis 360 Records](https://github.com/jmgold/SQL-Queries/blob/master/duplicate%20Axis%20360%20records%20records.sql)
