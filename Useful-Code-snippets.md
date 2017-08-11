@@ -82,6 +82,10 @@ Code examples useful for query construction
     date(order_date_gmt)
     date_part('year', order_date_gmt)
 
+### Divide by Zero error fix
+
+    (COUNT(i.id)/(NULLIF(SUM(i.checkout_total),0)))
+
 ### Encore URL
 
     'http://find.minlib.net/iii/encore/record/C__Rb'||bv.record_num   AS "URL"
