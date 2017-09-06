@@ -47,6 +47,7 @@ This is my attempt to organize my various queries, updated as time allows.
 * [Python Script Template](https://github.com/jmgold/SQL-Queries/blob/master/Python_script_template.py)
 
     **NOTE** Script developed by Gem Stone Logan and presented at 2017 IUG conference
+* [Collection Development SCAT by time](https://github.com/jmgold/SQL-Queries/blob/master/collection%20dev%20Scat%20by%20time.sql)
 * [Order Records Without Grids](https://github.com/jmgold/SQL-Queries/blob/master/order%20records%20without%20grids.sql)
 * [Purchase Alert](https://github.com/jmgold/SQL-Queries/blob/master/purchase%20alert%20with%20orders.sql)
 * [Volume Field Problems](https://github.com/jmgold/SQL-Queries/blob/master/volume%20field%20problems.sql)
