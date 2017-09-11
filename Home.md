@@ -7,7 +7,7 @@ This is my attempt to organize my various queries, updated as time allows.
 * [Duplicate Axis 360 Records](https://github.com/jmgold/SQL-Queries/blob/master/duplicate%20Axis%20360%20records%20records.sql)
 * [Duplicate Bib Records (By Index)](https://github.com/jmgold/SQL-Queries/blob/master/duplicate%20records%20by%20index%20i.sql)
 * [Duplicate Patron Records (by Name)](https://github.com/jmgold/SQL-Queries/blob/master/duplicate%20patron%20records.sql)
-* [Holds on Unavailable Titles](https://github.com/jmgold/SQL-Queries/blob/master/Unavailable%20holds.sql)
+* [Holds on Unavailable Titles](https://github.com/jmgold/SQL-Queries/blob/master/unavailable%20holds.sql)
 * [Items Without Parents](https://github.com/jmgold/SQL-Queries/blob/master/items%20without%20parents.sql)
 * [Old Order Records](https://github.com/jmgold/SQL-Queries/blob/master/Old%20Order%20Records.sql)
 * [On the Fly Records](https://github.com/jmgold/SQL-Queries/blob/master/on%20the%20fly%20records.sql)
