@@ -27,6 +27,22 @@ Code examples useful for query construction
       'x'
      ) AS "Bib Number"
 
+### Call number range table
+
+     CASE
+     WHEN varfield.field_content ~ '\|a0[0-9][0-9]' THEN '000'
+     WHEN varfield.field_content ~ '\|a1[0-9][0-9]' THEN '100'
+     WHEN varfield.field_content ~ '\|a2[0-9][0-9]' THEN '200'
+     WHEN varfield.field_content ~ '\|a3[0-9][0-9]' THEN '300'
+     WHEN varfield.field_content ~ '\|a4[0-9][0-9]' THEN '400'
+     WHEN varfield.field_content ~ '\|a5[0-9][0-9]' THEN '500'
+     WHEN varfield.field_content ~ '\|a6[0-9][0-9]' THEN '600'
+     WHEN varfield.field_content ~ '\|a7[0-9][0-9]' THEN '700'
+     WHEN varfield.field_content ~ '\|a8[0-9][0-9]' THEN '800'
+     WHEN varfield.field_content ~ '\|a9[0-9][0-9]' THEN '900'
+     ELSE 'unknown'
+     END AS "Call#_Range",
+
 ### Concatenate multiple fields
 
     patron_record_fullname.first_name || ' ' || patron_record_fullname.middle_name || ' ' || patron_record_fullname.last_name AS Name
