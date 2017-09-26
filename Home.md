@@ -20,7 +20,8 @@ This is my attempt to organize my various queries, updated as time allows.
 ## Collection Development Queries
 * [Average Age of Collection By Scat](https://github.com/jmgold/SQL-Queries/blob/master/average%20age%20by%20scat.sql)
 * [Bibs with duplicate copies](https://github.com/jmgold/SQL-Queries/blob/master/bibs%20with%20multiple%20copies%20owned%20by%201%20library.sql)
-* [Collection Development SCAT by time](https://github.com/jmgold/SQL-Queries/blob/master/collection%20dev%20Scat%20by%20time.sql)
+* [Collection Development by Language](https://github.com/jmgold/SQL-Queries/blob/master/collection%20dev%20by%20language.sql)
+* [Collection Development by SCAT](https://github.com/jmgold/SQL-Queries/blob/master/collection%20dev%20Scat%20by%20time.sql)
 * [Cost Per Circ](https://github.com/jmgold/SQL-Queries/blob/master/average%20item%20price.sql) 
 * [Item](https://github.com/jmgold/SQL-Queries/blob/master/collection%20dev%20item%20report.sql) / [Order](https://github.com/jmgold/SQL-Queries/blob/master/collection%20dev%20order%20report.sql) Collection Development
     
@@ -47,7 +48,7 @@ This is my attempt to organize my various queries, updated as time allows.
 * [Python Script Template](https://github.com/jmgold/SQL-Queries/blob/master/Python_script_template.py)
 
     **NOTE** Script developed by Gem Stone Logan and presented at 2017 IUG conference
-* [Collection Development SCAT by time](https://github.com/jmgold/SQL-Queries/blob/master/collection%20dev%20Scat%20by%20time.sql)
+* [Collection Development by SCAT](https://github.com/jmgold/SQL-Queries/blob/master/collection%20dev%20Scat%20by%20time.sql)
 * [Order Records Without Grids](https://github.com/jmgold/SQL-Queries/blob/master/order%20records%20without%20grids.sql)
 * [Purchase Alert](https://github.com/jmgold/SQL-Queries/blob/master/purchase%20alert%20with%20orders.sql)
 * [Volume Field Problems](https://github.com/jmgold/SQL-Queries/blob/master/volume%20field%20problems.sql)
