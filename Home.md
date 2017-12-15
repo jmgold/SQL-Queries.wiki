@@ -11,6 +11,7 @@ This is my attempt to organize my various queries, updated as time allows.
 * [Items Without Parents](https://github.com/jmgold/SQL-Queries/blob/master/items%20without%20parents.sql)
 * [Old Order Records](https://github.com/jmgold/SQL-Queries/blob/master/Old%20Order%20Records.sql)
 * [On the Fly Records](https://github.com/jmgold/SQL-Queries/blob/master/on%20the%20fly%20records.sql)
+* [Online Patron Conversion Errors](https://github.com/jmgold/SQL-Queries/blob/master/online%20patron%20conversion%20errors.sql)
 * [Orders On Hold](https://github.com/jmgold/SQL-Queries/blob/master/orders%20on%20hold.sql)
 * [Order Records Outside of Scopes (Downloaded Without Grid)](https://github.com/jmgold/SQL-Queries/blob/master/order%20records%20without%20grids.sql)
 * [Unused iTypes](https://github.com/jmgold/SQL-Queries/blob/master/Unused%20itypes.sql)
