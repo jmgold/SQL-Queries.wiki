@@ -14,7 +14,7 @@ This is my attempt to organize my various queries, updated as time allows.
 * [Online Patron Conversion Errors](https://github.com/jmgold/SQL-Queries/blob/master/online%20patron%20conversion%20errors.sql)
 * [Orders On Hold](https://github.com/jmgold/SQL-Queries/blob/master/orders%20on%20hold.sql)
 * [Order Records Outside of Scopes (Downloaded Without Grid)](https://github.com/jmgold/SQL-Queries/blob/master/order%20records%20without%20grids.sql)
-* [Patron Records with data entry errors](https://github.com/jmgold/SQL-Queries/blob/master/bad%20patron%20records.sql)
+* [Patron Records with data entry errors](https://github.com/jmgold/SQL-Queries/blob/master/invalid%20patron%20records.sql)
 * [Patrons with duplicate Online Renewal Charges](https://github.com/jmgold/SQL-Queries/blob/master/patrons%20with%20duplicate%20charges.sql)
 * [Unused iTypes](https://github.com/jmgold/SQL-Queries/blob/master/Unused%20itypes.sql)
 * [unused pTypes](https://github.com/jmgold/SQL-Queries/blob/master/Unused%20ptypes.sql)
@@ -53,7 +53,7 @@ This is my attempt to organize my various queries, updated as time allows.
     **NOTE** Script developed by Gem Stone Logan and presented at 2017 IUG conference
 * [Collection Development by SCAT](https://github.com/jmgold/SQL-Queries/blob/master/collection%20dev%20Scat%20by%20time.sql)
 * [Order Records Without Grids](https://github.com/jmgold/SQL-Queries/blob/master/order%20records%20without%20grids.sql)
-* [Patron Records with data entry errors](https://github.com/jmgold/SQL-Queries/blob/master/bad%20patron%20records.sql)
+* [Patron Records with data entry errors](https://github.com/jmgold/SQL-Queries/blob/master/invalid%20patron%20records.sql)
 * [Patrons with duplicate Online Renewal Charges](https://github.com/jmgold/SQL-Queries/blob/master/patrons%20with%20duplicate%20charges.sql)
 * [Purchase Alert](https://github.com/jmgold/SQL-Queries/blob/master/purchase%20alert%20with%20orders.sql)
 * [Volume Field Problems](https://github.com/jmgold/SQL-Queries/blob/master/volume%20field%20problems.sql)
