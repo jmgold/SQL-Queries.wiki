@@ -35,6 +35,7 @@ This is my attempt to organize my various queries, updated as time allows.
 * [Network-wide Stats Query On Review File](https://github.com/jmgold/SQL-Queries/blob/master/review%20file%20location%20count.sql)
 
 ## Miscellaneous Reports
+* [Amount Spent Per Scat](https://github.com/jmgold/SQL-Queries/blob/master/amount%20spent%20per%20scat.sql)
 * [ARIS Holdings By IType](https://github.com/jmgold/SQL-Queries/blob/master/aris%20holdings%20count%20by%20itype.sql)
 * [ARIS Holdings By MatType](https://github.com/jmgold/SQL-Queries/blob/master/aris%20holdings%20count.sql)
 * [Average Time to Pay Fine](https://github.com/jmgold/SQL-Queries/blob/master/Average%20time%20to%20pay%20fine.sql)
