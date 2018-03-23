@@ -26,14 +26,13 @@ This is my attempt to organize my various queries, updated as time allows.
 * [Collection Development by Language](https://github.com/jmgold/SQL-Queries/blob/master/collection%20dev%20by%20language.sql)
 * [Collection Development by SCAT](https://github.com/jmgold/SQL-Queries/blob/master/collection%20dev%20Scat%20by%20time.sql)
 * [Cost Per Circ](https://github.com/jmgold/SQL-Queries/blob/master/average%20item%20price.sql) 
-* [Item](https://github.com/jmgold/SQL-Queries/blob/master/collection%20dev%20item%20report.sql) / [Order](https://github.com/jmgold/SQL-Queries/blob/master/collection%20dev%20order%20report.sql) Collection Development
-* [Top Requests List](https://github.com/jmgold/SQL-Queries/blob/master/top%20requests%20list.sql)
-    
+* [Item](https://github.com/jmgold/SQL-Queries/blob/master/collection%20dev%20item%20report.sql) / [Order](https://github.com/jmgold/SQL-Queries/blob/master/collection%20dev%20order%20report.sql) Collection Development  
     **NOTE** put results of two reports together by mattype columns
 * [Collection Development Item report with Relative totals (total circ version)](https://github.com/jmgold/SQL-Queries/blob/master/collection%20dev%20item%20report%20with%20relative%20totals.sql)
 * [Collection Development Item report with Relative Totals (YTD circ version)](https://github.com/jmgold/SQL-Queries/blob/master/collection%20dev%20item%20report%20with%20relative%20totals%20ytd.sql)
 * [Purchase Alert With Orders](https://github.com/jmgold/SQL-Queries/blob/master/purchase%20alert%20with%20orders.sql)
 * [Network-wide Stats Query On Review File](https://github.com/jmgold/SQL-Queries/blob/master/review%20file%20location%20count.sql)
+* [Top Requests List](https://github.com/jmgold/SQL-Queries/blob/master/top%20requests%20list.sql)
 
 ## Miscellaneous Reports
 * [Amount Spent Per Scat](https://github.com/jmgold/SQL-Queries/blob/master/amount%20spent%20per%20scat.sql)
