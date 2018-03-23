@@ -27,6 +27,7 @@ This is my attempt to organize my various queries, updated as time allows.
 * [Collection Development by SCAT](https://github.com/jmgold/SQL-Queries/blob/master/collection%20dev%20Scat%20by%20time.sql)
 * [Cost Per Circ](https://github.com/jmgold/SQL-Queries/blob/master/average%20item%20price.sql) 
 * [Item](https://github.com/jmgold/SQL-Queries/blob/master/collection%20dev%20item%20report.sql) / [Order](https://github.com/jmgold/SQL-Queries/blob/master/collection%20dev%20order%20report.sql) Collection Development
+* [Top Requests List](https://github.com/jmgold/SQL-Queries/blob/master/top%20requests%20list.sql)
     
     **NOTE** put results of two reports together by mattype columns
 * [Collection Development Item report with Relative totals (total circ version)](https://github.com/jmgold/SQL-Queries/blob/master/collection%20dev%20item%20report%20with%20relative%20totals.sql)
