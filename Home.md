@@ -58,6 +58,7 @@ This is my attempt to organize my various queries, updated as time allows.
 * [Collection Development by SCAT](https://github.com/jmgold/SQL-Queries/blob/master/collection%20dev%20Scat%20by%20time.sql)
 * [Order Records Without Grids](https://github.com/jmgold/SQL-Queries/blob/master/order%20records%20without%20grids.sql)
 * [Patron Records with data entry errors](https://github.com/jmgold/SQL-Queries/blob/master/invalid%20patron%20records.sql)
+* [Patron Records with invalid e-mail fields](https://github.com/jmgold/SQL-Queries/blob/master/Bad%20e-mail%20fields.sql)
 * [Patrons with duplicate Online Renewal Charges](https://github.com/jmgold/SQL-Queries/blob/master/patrons%20with%20duplicate%20charges.sql)
 * [Purchase Alert](https://github.com/jmgold/SQL-Queries/blob/master/purchase%20alert%20with%20orders.sql)
 * [Volume Field Problems](https://github.com/jmgold/SQL-Queries/blob/master/volume%20field%20problems.sql)
