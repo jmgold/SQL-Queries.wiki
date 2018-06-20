@@ -40,6 +40,7 @@ This is my attempt to organize my various queries, updated as time allows.
 * [Holdings By Status](https://github.com/jmgold/SQL-Queries/blob/master/holdings%20by%20status.sql)
 * [Holdings Profile](https://github.com/jmgold/SQL-Queries/blob/master/Holdings%20Profile.sql)
 * [Items Added Loc By IType](https://github.com/jmgold/SQL-Queries/blob/master/items%20added%20loc%20by%20itype.sql)
+* [Magazine Count for ARIS](https://github.com/jmgold/SQL-Queries/blob/master/magazine%20count.sql)
 * [Patron Count By Barcode Prefix](https://github.com/jmgold/SQL-Queries/blob/master/patron%20count%20by%20barcode%20prefix.sql)
 * [Patron Count By PType](https://github.com/jmgold/SQL-Queries/blob/master/patron%20count%20by%20ptype.sql)
 
