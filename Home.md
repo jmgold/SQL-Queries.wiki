@@ -34,6 +34,15 @@ This is my attempt to organize my various queries, updated as time allows.
 * [Network-wide Stats Query On Review File](https://github.com/jmgold/SQL-Queries/blob/master/review%20file%20location%20count.sql)
 * [Top Requests List](https://github.com/jmgold/SQL-Queries/blob/master/top%20requests%20list.sql)
 
+## Annual Reports
+*[ARIS Holdings by IType](https://github.com/jmgold/SQL-Queries/blob/master/aris%20holdings%20count%20by%20itype.sql)
+*[ARIS Holdings by MatType](https://github.com/jmgold/SQL-Queries/blob/master/aris%20holdings%20count.sql)
+*[Holdings By Status](https://github.com/jmgold/SQL-Queries/blob/master/holdings%20by%20status.sql)
+*[Holdings Profile](https://github.com/jmgold/SQL-Queries/blob/master/Holdings%20Profile.sql)
+*[Items Added Loc By IType](https://github.com/jmgold/SQL-Queries/blob/master/items%20added%20loc%20by%20itype.sql)
+*[Patron Count By Barcode Prefix](https://github.com/jmgold/SQL-Queries/blob/master/patron%20count%20by%20barcode%20prefix.sql)
+*[Patron Count By PType](https://github.com/jmgold/SQL-Queries/blob/master/patron%20count%20by%20ptype.sql)
+
 ## Miscellaneous Reports
 * [Amount Spent Per Scat](https://github.com/jmgold/SQL-Queries/blob/master/amount%20spent%20per%20scat.sql)
 * [ARIS Holdings By IType](https://github.com/jmgold/SQL-Queries/blob/master/aris%20holdings%20count%20by%20itype.sql)
