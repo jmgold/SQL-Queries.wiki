@@ -41,6 +41,8 @@ This is my attempt to organize my various queries, updated as time allows.
 * [Holdings Profile](https://github.com/jmgold/SQL-Queries/blob/master/Holdings%20Profile.sql)
 * [Items Added Loc By IType](https://github.com/jmgold/SQL-Queries/blob/master/items%20added%20loc%20by%20itype.sql)
 * [Magazine Count for ARIS](https://github.com/jmgold/SQL-Queries/blob/master/magazine%20count.sql)
+* [Magazine Count by Checkin](https://github.com/jmgold/SQL-Queries/blob/master/magazine%20count%20checkin.sql)
+* [Magazine Count by Item](https://github.com/jmgold/SQL-Queries/blob/master/magazine%20count%20item.sql)
 * [Patron Count By Barcode Prefix](https://github.com/jmgold/SQL-Queries/blob/master/patron%20count%20by%20barcode%20prefix.sql)
 * [Patron Count By PType](https://github.com/jmgold/SQL-Queries/blob/master/patron%20count%20by%20ptype.sql)
 
@@ -48,6 +50,7 @@ This is my attempt to organize my various queries, updated as time allows.
 * [Amount Spent Per Scat](https://github.com/jmgold/SQL-Queries/blob/master/amount%20spent%20per%20scat.sql)
 * [ARIS Holdings By IType](https://github.com/jmgold/SQL-Queries/blob/master/aris%20holdings%20count%20by%20itype.sql)
 * [ARIS Holdings By MatType](https://github.com/jmgold/SQL-Queries/blob/master/aris%20holdings%20count.sql)
+* [Average Age by Last_checkout_date](https://github.com/jmgold/SQL-Queries/blob/master/average%20age%20by%20last_checkout.sql)
 * [Average Time to Pay Fine](https://github.com/jmgold/SQL-Queries/blob/master/Average%20time%20to%20pay%20fine.sql)
 * [Bibs With Items Only Using 1 IType](https://github.com/jmgold/SQL-Queries/blob/master/bibs%20with%20items%20in%20one%20itype%20but%20not%20others.sql)
 * [Collection Value By Location and IType](https://github.com/jmgold/SQL-Queries/blob/master/collection%20value%20by%20location%20and%20itype.sql)
