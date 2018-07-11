@@ -52,6 +52,7 @@ This is my attempt to organize my various queries, updated as time allows.
 * [ARIS Holdings By MatType](https://github.com/jmgold/SQL-Queries/blob/master/aris%20holdings%20count.sql)
 * [Average Age by Last_checkout_date](https://github.com/jmgold/SQL-Queries/blob/master/average%20age%20by%20last_checkout.sql)
 * [Average Time to Pay Fine](https://github.com/jmgold/SQL-Queries/blob/master/Average%20time%20to%20pay%20fine.sql)
+* [Bibs In a Subject With X Copies](https://github.com/jmgold/SQL-Queries/blob/master/bibs%20in%20a%20subject%20with%20x%20copies.sql)
 * [Bibs With Items Only Using 1 IType](https://github.com/jmgold/SQL-Queries/blob/master/bibs%20with%20items%20in%20one%20itype%20but%20not%20others.sql)
 * [Collection Value By Location and IType](https://github.com/jmgold/SQL-Queries/blob/master/collection%20value%20by%20location%20and%20itype.sql)
 * [Comcat NCIP records](https://github.com/jmgold/SQL-Queries/blob/master/comcat%20records.sql)
