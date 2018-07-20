@@ -1,5 +1,9 @@
 This is my attempt to organize my various queries, updated as time allows.
 
+## Booklists
+* [Random Available Titles](https://github.com/jmgold/SQL-Queries/blob/master/random%20available%20titles.sql)
+* [Top Requests List](https://github.com/jmgold/SQL-Queries/blob/master/top%20requests%20list.sql)
+
 ## Clean up reports
 * [Bad Price Fields](https://github.com/jmgold/SQL-Queries/blob/master/Bad%20price%20fields.sql)
 * [Bibs With Duplicate Non-Repeating Fields](https://github.com/jmgold/SQL-Queries/blob/master/records%20with%20duplicate%20non-repeating%20fields.sql)
