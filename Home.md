@@ -3,6 +3,7 @@ This is my attempt to organize my various queries, updated as time allows.
 ## Booklists
 * [Random Available Titles](https://github.com/jmgold/SQL-Queries/blob/master/random%20available%20titles.sql)
 * [Top Requests List](https://github.com/jmgold/SQL-Queries/blob/master/top%20requests%20list.sql)
+* [Top Request Per Library](https://github.com/jmgold/SQL-Queries/blob/master/top%20request%20at%20a%20library.sql)
 
 ## Clean up reports
 * [Bad Price Fields](https://github.com/jmgold/SQL-Queries/blob/master/Bad%20price%20fields.sql)
