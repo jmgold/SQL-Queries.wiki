@@ -126,6 +126,10 @@ Code examples useful for query construction
 
     location_code LIKE 'nee%'
 
+### MD5 Hash Patron IDs
+
+    md5(CAST(c.patron_record_id AS varchar))
+
 ### Mode
 
     MODE() WITHIN GROUP (order by i.price)
