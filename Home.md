@@ -58,6 +58,7 @@ This is my attempt to organize my various queries, updated as time allows.
 * [ARIS Holdings By IType](https://github.com/jmgold/SQL-Queries/blob/master/aris%20holdings%20count%20by%20itype.sql)
 * [ARIS Holdings By MatType](https://github.com/jmgold/SQL-Queries/blob/master/aris%20holdings%20count.sql)
 * [Average Age by Last_checkout_date](https://github.com/jmgold/SQL-Queries/blob/master/average%20age%20by%20last_checkout.sql)
+* [Average Patron](https://github.com/jmgold/SQL-Queries/blob/master/avg%20patron.sql)
 * [Average Time to Pay Fine](https://github.com/jmgold/SQL-Queries/blob/master/Average%20time%20to%20pay%20fine.sql)
 * [Bibs In a Subject With X Copies](https://github.com/jmgold/SQL-Queries/blob/master/bibs%20in%20a%20subject%20with%20x%20copies.sql)
 * [Bibs With Items Only Using 1 IType](https://github.com/jmgold/SQL-Queries/blob/master/bibs%20with%20items%20in%20one%20itype%20but%20not%20others.sql)
@@ -74,6 +75,7 @@ This is my attempt to organize my various queries, updated as time allows.
 * [Unique Patron Checkouts](https://github.com/jmgold/SQL-Queries/blob/master/unique%20patron%20checkouts.sql)
 * [Users with SierraWeb option enabled](https://github.com/jmgold/SQL-Queries/blob/master/user%20with%20sierraweb%20permission.sql)
 * [User Permissions](https://github.com/jmgold/SQL-Queries/blob/master/user%20permissions.sql)
+* [Value Calculator](https://github.com/jmgold/SQL-Queries/blob/master/weekly%20value%20calculator.sql)
 
 ## Queries for use with python automation script
 * [Python Script Template](https://github.com/jmgold/SQL-Queries/blob/master/Python_script_template.py)
