@@ -2,6 +2,7 @@ This is my attempt to organize my various queries, updated as time allows.
 
 ## Booklists
 * [Frequently Overdue Titles](https://github.com/jmgold/SQL-Queries/blob/master/frequently%20overdue%20titles.sql)
+* [Just Returned](https://github.com/jmgold/SQL-Queries/blob/master/just%20returned.sql)
 * [Popular authors](https://github.com/jmgold/SQL-Queries/blob/master/popular%20authors.sql)
 * [Random Available Titles](https://github.com/jmgold/SQL-Queries/blob/master/random%20available%20titles.sql)
 * [Top Requests List](https://github.com/jmgold/SQL-Queries/blob/master/top%20requests%20list.sql)
