@@ -1,10 +1,13 @@
 This is my attempt to organize my various queries, updated as time allows.
 
 ## Booklists
+* [Coming Soon Books](https://github.com/jmgold/SQL-Queries/blob/master/coming%20soon%20books.sql)
+* [Coming Soon Video](https://github.com/jmgold/SQL-Queries/blob/master/coming%20soon%20video.sql)
 * [Frequently Overdue Titles](https://github.com/jmgold/SQL-Queries/blob/master/frequently%20overdue%20titles.sql)
 * [Just Returned](https://github.com/jmgold/SQL-Queries/blob/master/just%20returned.sql)
 * [Popular authors](https://github.com/jmgold/SQL-Queries/blob/master/popular%20authors.sql)
 * [Random Available Titles](https://github.com/jmgold/SQL-Queries/blob/master/random%20available%20titles.sql)
+* [Seasonal lists](https://github.com/jmgold/SQL-Queries/tree/master/Seasonal%20booklists)
 * [Top Requests List](https://github.com/jmgold/SQL-Queries/blob/master/top%20requests%20list.sql)
 * [Top Request Per Library](https://github.com/jmgold/SQL-Queries/blob/master/top%20request%20at%20a%20library.sql)
 
