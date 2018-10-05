@@ -13,6 +13,7 @@ This is my attempt to organize my various queries, updated as time allows.
 * [Seasonal lists](https://github.com/jmgold/SQL-Queries/tree/master/Seasonal%20booklists)
 * [Top Requests List](https://github.com/jmgold/SQL-Queries/blob/master/top%20requests%20list.sql)
 * [Top Request Per Library](https://github.com/jmgold/SQL-Queries/blob/master/top%20request%20at%20a%20library.sql)
+* [Trending Titles](https://github.com/jmgold/SQL-Queries/blob/master/trending%20titles%20list.sql)
 
 ## Clean up reports
 * [Bad Price Fields](https://github.com/jmgold/SQL-Queries/blob/master/Bad%20price%20fields.sql)
