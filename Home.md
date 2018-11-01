@@ -5,6 +5,7 @@ This is my attempt to organize my various queries, updated as time allows.
 * [Coming Soon Books](https://github.com/jmgold/SQL-Queries/blob/master/coming%20soon%20books.sql)
 * [Coming Soon Video](https://github.com/jmgold/SQL-Queries/blob/master/coming%20soon%20video.sql)
 * [Curated List - Library of Things](https://github.com/jmgold/SQL-Queries/blob/master/library%20of%20things%20list.sql)
+* [Favorites for the Year](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/Favorites%20for%20the%20year.sql)
 * [Frequently Overdue Titles](https://github.com/jmgold/SQL-Queries/blob/master/frequently%20overdue%20titles.sql)
 * [Just Returned](https://github.com/jmgold/SQL-Queries/blob/master/just%20returned.sql)
 * [New Audiobooks](https://github.com/jmgold/SQL-Queries/blob/master/new%20audiobook%20list.sql)
