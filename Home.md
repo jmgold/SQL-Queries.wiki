@@ -36,6 +36,7 @@ This is my attempt to organize my various queries, updated as time allows.
 * [Order Records Outside of Scopes (Downloaded Without Grid)](https://github.com/jmgold/SQL-Queries/blob/master/order%20records%20without%20grids.sql)
 * [Patron Records with data entry errors](https://github.com/jmgold/SQL-Queries/blob/master/invalid%20patron%20records.sql)
 * [Patrons with duplicate Online Renewal Charges](https://github.com/jmgold/SQL-Queries/blob/master/patrons%20with%20duplicate%20charges.sql)
+* [Too Many Renewals](https://github.com/jmgold/SQL-Queries/blob/master/too%20many%20renewals.sql)
 * [Unused iTypes](https://github.com/jmgold/SQL-Queries/blob/master/Unused%20itypes.sql)
 * [unused pTypes](https://github.com/jmgold/SQL-Queries/blob/master/Unused%20ptypes.sql)
 * [Volume Fields That Should Not Be Used](https://github.com/jmgold/SQL-Queries/blob/master/volume%20field%20problems.sql)
