@@ -11,6 +11,7 @@ This is my attempt to organize my various queries, updated as time allows.
 * [New Audiobooks](https://github.com/jmgold/SQL-Queries/blob/master/new%20audiobook%20list.sql)
 * [New Books](https://github.com/jmgold/SQL-Queries/blob/master/new%20books%20list.sql)
 * [New Videos](https://github.com/jmgold/SQL-Queries/blob/master/new%20video%20list.sql)
+* [New Year's Resolutions](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/new%20years%20resolutions.sql)
 * [Popular authors](https://github.com/jmgold/SQL-Queries/blob/master/popular%20authors.sql)
 * [Random Available Titles](https://github.com/jmgold/SQL-Queries/blob/master/random%20available%20titles.sql)
 * [Seasonal lists](https://github.com/jmgold/SQL-Queries/tree/master/Seasonal%20booklists)
