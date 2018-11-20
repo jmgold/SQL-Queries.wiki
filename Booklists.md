@@ -20,6 +20,10 @@ Booklist queries used for [the Minuteman Library Network Website](https://www.mi
 
 ## Annual/Seasonal Lists
 * [Favorites for the Year](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/Favorites%20for%20the%20year.sql)
+* [Halloween](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/Halloween.sql)
+* [Happy Holidays - kids](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/happy%20holidays_kids.sql)
 * [New Year's Resolutions](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/new%20years%20resolutions.sql)
+* [Thanksgiving - Adult](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/thanksgiving.sql)
+* [Thanksgiving - Kids](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/thanksgiving_kids.sql)
 
 ## Temporary Lists
