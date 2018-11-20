@@ -1,0 +1,1 @@
+Booklist queries used for [the Minuteman Library Network Website](https://www.minlib.net/booklists/new-and-bestsellers/new-books)
