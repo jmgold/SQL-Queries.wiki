@@ -19,11 +19,27 @@ Booklist queries used for [the Minuteman Library Network Website](https://www.mi
 * [Trending Titles](https://github.com/jmgold/SQL-Queries/blob/master/trending%20titles%20list.sql)
 
 ## Annual/Seasonal Lists
+* [Civil Rights - Adult](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/civil%20rights.sql)
+* [Civil Rights - Kids](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/civil%20rights_kids.sql)
 * [Favorites for the Year](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/Favorites%20for%20the%20year.sql)
+* [Get Ready for Fall](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/get%20ready%20for%20fall.sql)
+* [Get Ready for Winter](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/get%20ready%20for%20winter.sql)
 * [Halloween](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/Halloween.sql)
 * [Happy Holidays - kids](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/happy%20holidays_kids.sql)
+* [Made for TV Christmas Movies](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/made%20for%20TV%20Chrismas%20movies.sql)
+* [NaNoWriMo](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/nanowrimo.sql)
 * [New Year's Resolutions](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/new%20years%20resolutions.sql)
+* [Patriots](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/patriots.sql)
+* [Record Store Day](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/lp.sql)
+* [Red Sox](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/red%20sox.sql)
+* [Romantic Movies](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/romantic%20movies.sql)
+* [Scary Stories - Kids](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/Scary%20stories_kids.sql)
 * [Thanksgiving - Adult](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/thanksgiving.sql)
 * [Thanksgiving - Kids](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/thanksgiving_kids.sql)
+* [Valentines Romances](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/valentines%20romances.sql)
+* [World Series](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/world%20series.sql)
 
 ## Temporary Lists
+* [A Christmas Carol](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/christmas%20carol.sql)
+* [Pirates](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/pirates.sql)
+* [To the Moon](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/to%20the%20moon.sql)
