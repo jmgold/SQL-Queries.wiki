@@ -14,6 +14,7 @@ Booklist queries used for [the Minuteman Library Network Website](https://www.mi
 * [Random Available Titles](https://github.com/jmgold/SQL-Queries/blob/master/random%20available%20titles.sql)
 * [Staff picks](https://github.com/jmgold/SQL-Queries/blob/master/staff%20picks.sql)
 * [STEAM books](https://github.com/jmgold/SQL-Queries/blob/master/steam%20list.sql)
+* [Top New Title Per Library By Circ](https://github.com/jmgold/SQL-Queries/blob/master/top%20circ%20new%20title%20by%20library.sql)
 * [Top Requests List](https://github.com/jmgold/SQL-Queries/blob/master/top%20requests%20list.sql)
 * [Top Request Per Library](https://github.com/jmgold/SQL-Queries/blob/master/top%20request%20at%20a%20library%20v2.sql)
 * [Trending Titles](https://github.com/jmgold/SQL-Queries/blob/master/trending%20titles%20list.sql)
