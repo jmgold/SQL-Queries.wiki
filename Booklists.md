@@ -42,6 +42,9 @@ Booklist queries used for [the Minuteman Library Network Website](https://www.mi
 
 ## Temporary Lists
 * [A Christmas Carol](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/christmas%20carol.sql)
+* [Day the Music Died](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/day%20the%20music%20died.sql)
+* [Elements](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/elements.sql)
+* [Social Networks](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/facebook.sql)
 * [Paris Peace Conference](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/paris%20peace%20conference.sql)
 * [Pirates](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/pirates.sql)
 * [Poe](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/poe.sql)
