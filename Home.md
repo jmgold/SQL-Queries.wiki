@@ -63,6 +63,7 @@ This is my attempt to organize my various queries, updated as time allows.
 * [Fund Summary](https://github.com/jmgold/SQL-Queries/blob/master/fund%20summary.sql)
 * [Item Status Count](https://github.com/jmgold/SQL-Queries/blob/master/Item%20status%20count.sql)
 * [Last Issue Received](https://github.com/jmgold/SQL-Queries/blob/master/last%20issue%20received.sql)
+* [Mass Market Paperbacks](https://github.com/jmgold/SQL-Queries/blob/master/paperbacks.sql)
 * [Patron Count By PType](https://github.com/jmgold/SQL-Queries/blob/master/patron%20count%20by%20ptype.sql)
 * [Patron Count By Barcode Prefix](https://github.com/jmgold/SQL-Queries/blob/master/patron%20count%20by%20barcode%20prefix.sql)
 * [Random Sampling of Records](https://github.com/jmgold/SQL-Queries/blob/master/random%20sampling%20of%20records.sql)
