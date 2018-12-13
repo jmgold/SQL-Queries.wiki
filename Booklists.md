@@ -31,6 +31,7 @@ Booklist queries used for [the Minuteman Library Network Website](https://www.mi
 * [NaNoWriMo](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/nanowrimo.sql)
 * [New Year's Resolutions](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/new%20years%20resolutions.sql)
 * [Patriots](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/patriots.sql)
+* [Presidents Day](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/presidents%20day.sql)
 * [Record Store Day](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/lp.sql)
 * [Red Sox](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/red%20sox.sql)
 * [Romantic Movies](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/romantic%20movies.sql)
