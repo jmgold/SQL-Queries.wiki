@@ -21,6 +21,7 @@ Booklist queries used for [the Minuteman Library Network Website](https://www.mi
 * [Trending Titles](https://github.com/jmgold/SQL-Queries/blob/master/trending%20titles%20list.sql)
 
 ## Annual/Seasonal Lists
+* [Chinese New Year - Kids](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/chinese%20new%20year_kids.sql)
 * [Civil Rights - Adult](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/civil%20rights.sql)
 * [Civil Rights - Kids](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/civil%20rights_kids.sql)
 * [Favorites for the Year](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/Favorites%20for%20the%20year.sql)
@@ -33,6 +34,7 @@ Booklist queries used for [the Minuteman Library Network Website](https://www.mi
 * [New Year's Resolutions](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/new%20years%20resolutions.sql)
 * [Patriots](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/patriots.sql)
 * [Presidents Day](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/presidents%20day.sql)
+* [Presidents Day - Kids](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/presidents%20day_kids.sql)
 * [Record Store Day](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/lp.sql)
 * [Red Sox](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/red%20sox.sql)
 * [Romantic Movies](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/romantic%20movies.sql)
