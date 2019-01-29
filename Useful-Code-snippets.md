@@ -148,13 +148,23 @@ Code examples useful for query construction
     item_view.record_creation_date_gmt < (localtimestamp - interval '60 days')
 
 ### Relative total
+    
     round(cast(count (*) as numeric (12,2)) / ((select cast(count (*)as numeric (12,2)) from sierra_view.item_view where location_code LIKE 'nee%')), 6) as relative_item_total
+
+### Reverse to extract last characters from a string
+
+    REVERSE(SUBSTRING(REVERSE(v.field_content) FOR 5))
 
 ### Review file query
 
     FROM
     sierra_view.bib_view as b 
     JOIN sierra_view.bool_set as sb ON b.id = sb.record_metadata_id AND sb.bool_info_id = '[review file #]'
+
+### split_part to parse strings
+
+    SPLIT_PART(v.field_content, ' ', 9)
+    -- Takes 9th segment of field_content delimited by a space
 
 ### Temp Table to compare two result sets
 
