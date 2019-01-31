@@ -21,6 +21,8 @@ Booklist queries used for [the Minuteman Library Network Website](https://www.mi
 * [Trending Titles](https://github.com/jmgold/SQL-Queries/blob/master/trending%20titles%20list.sql)
 
 ## Annual/Seasonal Lists
+* [Black History Month - Adult](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/black%20history%20month.sql)
+* [Black History Month - Kids](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/black%20history%20month_kids.sql)
 * [Chinese New Year - Kids](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/chinese%20new%20year_kids.sql)
 * [Civil Rights - Adult](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/civil%20rights.sql)
 * [Civil Rights - Kids](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/civil%20rights_kids.sql)
