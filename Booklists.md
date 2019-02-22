@@ -12,6 +12,7 @@ Booklist queries used for [the Minuteman Library Network Website](https://www.mi
 * [New Videos](https://github.com/jmgold/SQL-Queries/blob/master/new%20video%20list.sql)
 * [Popular Authors](https://github.com/jmgold/SQL-Queries/blob/master/popular%20authors.sql)
 * [Random Available Titles](https://github.com/jmgold/SQL-Queries/blob/master/random%20available%20titles.sql)
+* [Read the Book First](https://github.com/jmgold/SQL-Queries/blob/master/read%20the%20book%20first.sql)
 * [Staff Picks](https://github.com/jmgold/SQL-Queries/blob/master/staff%20picks.sql)
 * [STEAM Books](https://github.com/jmgold/SQL-Queries/blob/master/steam%20list.sql)
 * [Things to Do In Mass](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/things%20to%20do%20in%20mass.sql)
