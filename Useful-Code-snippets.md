@@ -4,6 +4,10 @@ Code examples useful for query construction
 
     string_agg(distinct(bib_record_location.location_code), ',')        AS "location code"
 
+### Author in firstname, lastname order
+
+    REPLACE(SPLIT_PART(SPLIT_PART(b.best_author,' (',1),', ',2),'.','')||' '||SPLIT_PART(b.best_author,', ',1)
+
 ### Calculate check digit
 
     SELECT
