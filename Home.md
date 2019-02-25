@@ -83,7 +83,7 @@ This is my attempt to organize my various queries, updated as time allows.
 * [Value Calculator](https://github.com/jmgold/SQL-Queries/blob/master/weekly%20value%20calculator.sql)
 
 ## Queries for use with python automation script
-* [Python Script Template](https://github.com/jmgold/SQL-Queries/blob/master/Python_script_template.py)
+* [Python Script Template](https://github.com/jmgold/SQL-Queries/blob/master/python_script_template.py)
 
     **NOTE** Script developed by Gem Stone Logan and presented at 2017 IUG conference
 * [Collection Development by SCAT](https://github.com/jmgold/SQL-Queries/blob/master/collection%20dev%20Scat%20by%20time.sql)
