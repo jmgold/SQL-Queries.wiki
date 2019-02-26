@@ -20,6 +20,7 @@ Booklist queries used for [the Minuteman Library Network Website](https://www.mi
 * [Top Requests List](https://github.com/jmgold/SQL-Queries/blob/master/top%20requests%20list.sql)
 * [Top Request Per Library](https://github.com/jmgold/SQL-Queries/blob/master/top%20request%20at%20a%20library%20v2.sql)
 * [Trending Titles](https://github.com/jmgold/SQL-Queries/blob/master/trending%20titles%20list.sql)
+* [Where Do I Begin? Mysteries](https://github.com/jmgold/SQL-Queries/blob/master/where%20do%20i%20start_mysteries.sql)
 
 ## Annual/Seasonal Lists
 * [Black History Month - Adult](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/black%20history%20month.sql)
