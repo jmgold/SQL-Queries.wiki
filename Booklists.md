@@ -57,3 +57,7 @@ Booklist queries used for [the Minuteman Library Network Website](https://www.mi
 * [Poe](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/poe.sql)
 * [Rasputin](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/rasputin.sql)
 * [To the Moon](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/to%20the%20moon.sql)
+
+## Python Automation Examples
+* [CSV](https://github.com/jmgold/SQL-Queries/blob/master/new%20books%20list_csv.py)
+* [HTML Table](https://github.com/jmgold/SQL-Queries/blob/master/new%20books%20list_html.py)
