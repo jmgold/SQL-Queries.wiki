@@ -25,9 +25,11 @@ Booklist queries used for [the Minuteman Library Network Website](https://www.mi
 ## Annual/Seasonal Lists
 * [Black History Month - Adult](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/black%20history%20month.sql)
 * [Black History Month - Kids](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/black%20history%20month_kids.sql)
+* [Boston Marathon](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/boston%20marathon.sql)
 * [Chinese New Year - Kids](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/chinese%20new%20year_kids.sql)
 * [Civil Rights - Adult](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/civil%20rights.sql)
 * [Civil Rights - Kids](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/civil%20rights_kids.sql)
+* [Earth Day - Kids](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/earth%20day_kids.sql)
 * [Easter - Kids](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/easter_kids.sql)
 * [Favorites for the Year](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/Favorites%20for%20the%20year.sql)
 * [Get Ready for Fall](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/get%20ready%20for%20fall.sql)
