@@ -55,6 +55,7 @@ Booklist queries used for [the Minuteman Library Network Website](https://www.mi
 * [World Series](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/world%20series.sql)
 
 ## Temporary Lists
+* [90s Music](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/90s%20music.sql)
 * [A Christmas Carol](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/christmas%20carol.sql)
 * [Day the Music Died](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/day%20the%20music%20died.sql)
 * [Elements](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/elements.sql)
