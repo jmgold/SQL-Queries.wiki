@@ -4,6 +4,7 @@ This is my attempt to organize my various queries, updated as time allows.
 * [Bad Item Barcodes](https://github.com/jmgold/SQL-Queries/blob/master/Bad%20item%20barcodes.sql)
 * [Bad Price Fields](https://github.com/jmgold/SQL-Queries/blob/master/Bad%20price%20fields.sql)
 * [Bibs With Duplicate Non-Repeating Fields](https://github.com/jmgold/SQL-Queries/blob/master/records%20with%20duplicate%20non-repeating%20fields.sql)
+* [Bibs With Paid Orders and no items at a library](https://github.com/jmgold/SQL-Queries/blob/master/bibs%20with%20paid%20orders%20and%20not%20items.sql)
 * [Course Reserves Items Off Reserve](https://github.com/jmgold/SQL-Queries/blob/master/course%20reserve%20items%20off%20reserve.sql)
 * [Duplicate Axis 360 Records](https://github.com/jmgold/SQL-Queries/blob/master/duplicate%20Axis%20360%20records%20records.sql)
 * [Duplicate Bib Records (By Index)](https://github.com/jmgold/SQL-Queries/blob/master/duplicate%20records%20by%20index%20i.sql)
