@@ -59,44 +59,6 @@ Code examples useful for query construction
 
     round(cast (fund.appropriation-fund.expenditure as numeric (12,2))/100, 2) AS "CASH BALANCE"
 
-### Convert Mattype Code to Label
-
-    CASE
-    WHEN brp.material_code = '2' THEN 'Large Print'
-    WHEN brp.material_code = '3' THEN 'Periodical'
-    WHEN brp.material_code = '4' THEN 'Spoken CD'
-    WHEN brp.material_code = '5' THEN 'DVD'
-    WHEN brp.material_code = '6' THEN 'Film/Strip'
-    WHEN brp.material_code = '7' THEN 'Music Cassette'
-    WHEN brp.material_code = '8' THEN 'LP'
-    WHEN brp.material_code = '9' THEN 'Juv Book + CD'
-    WHEN brp.material_code = 'a' THEN 'Book'
-    WHEN brp.material_code = 'b' THEN 'Archival Material'
-    WHEN brp.material_code = 'c' THEN 'Music Score'
-    WHEN brp.material_code = 'e' THEN 'Map'
-    WHEN brp.material_code = 'g' THEN 'VHS'
-    WHEN brp.material_code = 'h' THEN 'Downloadable eBook'
-    WHEN brp.material_code = 'i' THEN 'Spoken Cassette'
-    WHEN brp.material_code = 'j' THEN 'Music CD'
-    WHEN brp.material_code = 'k' THEN '2D Visual Material'
-    WHEN brp.material_code = 'l' THEN 'Downloadable Video'
-    WHEN brp.material_code = 'm' THEN 'Software'
-    WHEN brp.material_code = 'n' THEN 'Console Game'
-    WHEN brp.material_code = 'o' THEN 'Kit'
-    WHEN brp.material_code = 'p' THEN 'Mixed Material'
-    WHEN brp.material_code = 'q' THEN 'Equipment'
-    WHEN brp.material_code = 'r' THEN '3D Object'
-    WHEN brp.material_code = 's' THEN 'Downloadable Audiobook'
-    WHEN brp.material_code = 't' THEN 'Manuscript'
-    WHEN brp.material_code = 'u' THEN 'Blu-ray'
-    WHEN brp.material_code = 'v' THEN 'eReader/Tablet'
-    WHEN brp.material_code = 'w' THEN 'Downloadable Music'
-    WHEN brp.material_code = 'x' THEN 'Playaway Video'
-    WHEN brp.material_code = 'y' THEN 'Online'
-    WHEN brp.material_code = 'z' THEN 'Playaway Audio'
-    ELSE 'unexpected code '||brp.material_code
-    END     AS "MatType"
-
 ### Converting timestamps
 
     date(order_date_gmt)
