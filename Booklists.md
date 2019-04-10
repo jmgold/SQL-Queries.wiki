@@ -60,6 +60,7 @@ Booklist queries used for [the Minuteman Library Network Website](https://www.mi
 ## Temporary Lists
 * [90s Music](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/90s%20music.sql)
 * [A Christmas Carol](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/christmas%20carol.sql)
+* [Da Vinci](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/leonardo%20da%20vinci.sql)
 * [Day the Music Died](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/day%20the%20music%20died.sql)
 * [Elements](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/elements.sql)
 * [Kurt Cobain](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/nirvana.sql)
@@ -70,6 +71,8 @@ Booklist queries used for [the Minuteman Library Network Website](https://www.mi
 * [Rasputin](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/rasputin.sql)
 * [Social Networks](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/facebook.sql)
 * [To the Moon](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/to%20the%20moon.sql)
+* [Trains - Kids](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/trains_kids.sql)
+* [Victoria](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/victoria.sql)
 * [Walt Whitman](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/walt%20whitman.sql)
 
 ## Python Automation Examples
