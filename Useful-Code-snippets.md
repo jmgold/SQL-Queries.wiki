@@ -128,6 +128,16 @@ Code examples useful for query construction
     
     round(cast(count (*) as numeric (12,2)) / ((select cast(count (*)as numeric (12,2)) from sierra_view.item_view where location_code LIKE 'nee%')), 6) as relative_item_total
 
+### Replace fixed field codes with labels
+
+    SELECT
+    p.name
+    FROM
+    sierra_view.item_record i
+    JOIN
+    sierra_view.itype_property_myuser p
+    ON i.itype_code_num = p.code
+
 ### Reverse to extract last characters from a string
 
     REVERSE(SUBSTRING(REVERSE(v.field_content) FOR 5))
