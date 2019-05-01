@@ -47,9 +47,9 @@ Code examples useful for query construction
      ELSE 'unknown'
      END AS "Call#_Range",
 
-### Concatenate multiple fields
+### Concatenate multiple fields account for null values
 
-    patron_record_fullname.first_name || ' ' || patron_record_fullname.middle_name || ' ' || patron_record_fullname.last_name AS Name
+    patron_record_fullname.first_name || ' ' || COALESCE(patron_record_fullname.middle_name, '') || ' ' || patron_record_fullname.last_name AS Name
 
 ### Convert id to record number
 
