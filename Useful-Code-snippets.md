@@ -127,6 +127,13 @@ Code examples useful for query construction
     sierra_view.bib_view as b 
     JOIN sierra_view.bool_set as sb ON b.id = sb.record_metadata_id AND sb.bool_info_id = '[review file #]'
 
+### Row numbers
+
+    SELECT
+    ROW_NUMBER() OVER (ORDER BY bib_record_property.best_title DESC) AS row_num,
+    bib_record_property.best_title AS title,
+    COUNT(bib_record_item_record_link.item_record_id) AS item_count
+
 ### split_part to parse strings
 
     SPLIT_PART(v.field_content, ' ', 9)
