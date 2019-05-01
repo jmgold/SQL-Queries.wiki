@@ -150,7 +150,7 @@ Code examples useful for query construction
     SPLIT_PART(v.field_content, ' ', 9)
     -- Takes 9th segment of field_content delimited by a space
 
-### Temp Table to compare two result sets
+### Temp Table
 
     DROP TABLE IF EXISTS mvhdholds;
     CREATE TEMP TABLE mvhdholds AS
