@@ -47,9 +47,20 @@ Code examples useful for query construction
      ELSE 'unknown'
      END AS "Call#_Range",
 
+### Call number sort by department
+
+    ORDER BY
+    CASE
+    WHEN SUBSTRING(i.location_code FROM 4 FOR 1) = 'j' THEN 2
+    WHEN SUBSTRING(i.location_code FROM 4 FOR 1) = 'y' THEN 3
+    ELSE 1
+    END,
+    ip.call_number
+
 ### Concatenate multiple fields account for null values
 
-    patron_record_fullname.first_name || ' ' || COALESCE(patron_record_fullname.middle_name, '') || ' ' || patron_record_fullname.last_name AS Name
+    patron_record_fullname.first_name || ' ' || COALESCE(patron_record_fullname.middle_name, '') || ' ' || 
+    patron_record_fullname.last_name AS Name
 
 ### Convert id to record number
 
