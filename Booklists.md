@@ -67,6 +67,7 @@ Booklist queries used for [the Minuteman Library Network Website](https://www.mi
 * [A Christmas Carol](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/christmas%20carol.sql)
 * [Da Vinci](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/leonardo%20da%20vinci.sql)
 * [Day the Music Died](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/day%20the%20music%20died.sql)
+* [D-Day](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/d%20day.sql)
 * [Elements](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/elements.sql)
 * [Kurt Cobain](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/nirvana.sql)
 * [Paris Peace Conference](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/paris%20peace%20conference.sql)
@@ -77,8 +78,10 @@ Booklist queries used for [the Minuteman Library Network Website](https://www.mi
 * [Social Networks](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/facebook.sql)
 * [To the Moon](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/to%20the%20moon.sql)
 * [Trains - Kids](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/trains_kids.sql)
+* [Treaty of Versailles](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/treaty%20of%20versailles.sql)
 * [Victoria](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/victoria.sql)
 * [Walt Whitman](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/walt%20whitman.sql)
+* [Women's Suffrage](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/suffrage.sql)
 
 ## Python Automation Examples
 * [CSV](https://github.com/jmgold/SQL-Queries/blob/master/new%20books%20list_csv.py)
