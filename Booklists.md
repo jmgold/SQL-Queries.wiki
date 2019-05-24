@@ -51,6 +51,7 @@ Booklist queries used for [the Minuteman Library Network Website](https://www.mi
 * [Pasover - Kids](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/passover_kids.sql)
 * [Presidents Day](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/presidents%20day.sql)
 * [Presidents Day - Kids](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/presidents%20day_kids.sql)
+* [Pride - Adult](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/pride.sql)
 * [Pride - Kids](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/pride_kids.sql)
 * [Ramadan - Kids](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/ramadan_kids.sql)
 * [Record Store Day](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/lp.sql)
