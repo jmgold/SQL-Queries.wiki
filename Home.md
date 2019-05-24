@@ -84,7 +84,7 @@ This is my attempt to organize my various queries, updated as time allows.
 * [Recent Circ Transactions By PNumber](https://github.com/jmgold/SQL-Queries/blob/master/recent%20circ%20transaction%20by%20pnumber.sql)
 * [Record Counts](https://github.com/jmgold/SQL-Queries/blob/master/record%20count.sql)
 * [Shelf List](https://github.com/jmgold/SQL-Queries/blob/master/shelf%20list.sql)
-* [Transit snapshot](https://github.com/jmgold/SQL-Queries/blob/master/transit%20snapshot.sql)
+* [Transit snapshot](https://github.com/jmgold/SQL-Queries/blob/master/in%20transit%20snapshot.sql)
 * [Unique Patron Checkouts](https://github.com/jmgold/SQL-Queries/blob/master/unique%20patron%20checkouts.sql)
 * [Users with SierraWeb option enabled](https://github.com/jmgold/SQL-Queries/blob/master/user%20with%20sierraweb%20permission.sql)
 * [User Permissions](https://github.com/jmgold/SQL-Queries/blob/master/user%20permissions.sql)
