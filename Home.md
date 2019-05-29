@@ -61,6 +61,7 @@ This is my attempt to organize my various queries, updated as time allows.
 * [Bibs With Items Only Using 1 IType](https://github.com/jmgold/SQL-Queries/blob/master/bibs%20with%20items%20in%20one%20itype%20but%20not%20others.sql)
 * [Blocked patron stats](https://github.com/jmgold/SQL-Queries/blob/master/blocked%20patron%20stats.sql)
 * [Call # Browse / Shelf List](https://github.com/jmgold/SQL-Queries/blob/master/call%20number%20browse.sql)
+* [Check digit function](https://github.com/jmgold/SQL-Queries/blob/master/rec2check.sql)
 * [Checkin Box Export](https://github.com/jmgold/SQL-Queries/blob/master/checkin%20box%20export.sql)
 * [Collection Value By Location and IType](https://github.com/jmgold/SQL-Queries/blob/master/collection%20value%20by%20location%20and%20itype.sql)
 * [Comcat NCIP records](https://github.com/jmgold/SQL-Queries/blob/master/comcat%20records.sql)
