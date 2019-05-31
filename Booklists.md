@@ -83,6 +83,7 @@ Booklist queries used for [the Minuteman Library Network Website](https://www.mi
 * [Victoria](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/victoria.sql)
 * [Walt Whitman](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/walt%20whitman.sql)
 * [Women's Suffrage](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/suffrage.sql)
+* [Women's Suffrage - Kids](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/suffrage_kids.sql)
 
 ## Python Automation Examples
 * [CSV](https://github.com/jmgold/SQL-Queries/blob/master/new%20books%20list_csv.py)
