@@ -75,6 +75,15 @@ Code examples useful for query construction
     date(order_date_gmt)
     date_part('year', order_date_gmt)
 
+### Crosstab by hour
+
+    SELECT
+    m.creation_date_gmt::DATE,
+    COUNT(p.id) FILTER (WHERE EXTRACT(HOUR from m.creation_date_gmt) = 15) AS "3pm",
+    COUNT(p.id) FILTER (WHERE EXTRACT(HOUR from m.creation_date_gmt) = 16) AS "4pm",
+    COUNT(p.id) FILTER (WHERE (EXTRACT(HOUR from m.creation_date_gmt) = 17 AND EXTRACT(MINUTE FROM M.creation_date_gmt) < 30)) AS "5pm",
+    COUNT(p.id) FILTER (WHERE (EXTRACT(HOUR from m.creation_date_gmt) = 17 AND EXTRACT(MINUTE FROM M.creation_date_gmt) >= 30)) AS "530pm",
+
 ### Divide by Zero error fix
 
     (COUNT(i.id)/(NULLIF(SUM(i.checkout_total),0)))
