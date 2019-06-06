@@ -80,6 +80,7 @@ This is my attempt to organize my various queries, updated as time allows.
 * [Patron Count By PType](https://github.com/jmgold/SQL-Queries/blob/master/patron%20count%20by%20ptype.sql)
 * [Patron Count By Barcode Prefix](https://github.com/jmgold/SQL-Queries/blob/master/patron%20count%20by%20barcode%20prefix.sql)
 * [Patron Count By Zipcode](https://github.com/jmgold/SQL-Queries/blob/master/patron%20count%20by%20zip%20code.sql)
+* [Patrons created by hour](https://github.com/jmgold/SQL-Queries/blob/master/patrons%20created%20by%20hour.sql)
 * [Payments Against a Fund](https://github.com/jmgold/SQL-Queries/blob/master/Payments%20against%20a%20fund.sql)
 * [Random Sampling of Records](https://github.com/jmgold/SQL-Queries/blob/master/random%20sampling%20of%20records.sql)
 * [Recent Circ Transactions By PNumber](https://github.com/jmgold/SQL-Queries/blob/master/recent%20circ%20transaction%20by%20pnumber.sql)
