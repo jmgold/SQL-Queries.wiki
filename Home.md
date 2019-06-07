@@ -77,6 +77,7 @@ This is my attempt to organize my various queries, updated as time allows.
 * [Loan Rule Snapshot by Checkout](https://github.com/jmgold/SQL-Queries/blob/master/loan%20rule%20snapshot%20by%20checkout.sql)
 * [Loan Rule Snapshot by Fine](https://github.com/jmgold/SQL-Queries/blob/master/loan%20rule%20snapshot%20by%20fine.sql)
 * [Mass Market Paperbacks](https://github.com/jmgold/SQL-Queries/blob/master/paperbacks.sql)
+* [Patron Count At a Location](https://github.com/jmgold/SQL-Queries/blob/master/patron%20counts%20at%20a%20location.sql)
 * [Patron Count By PType](https://github.com/jmgold/SQL-Queries/blob/master/patron%20count%20by%20ptype.sql)
 * [Patron Count By Barcode Prefix](https://github.com/jmgold/SQL-Queries/blob/master/patron%20count%20by%20barcode%20prefix.sql)
 * [Patron Count By Zipcode](https://github.com/jmgold/SQL-Queries/blob/master/patron%20count%20by%20zip%20code.sql)
