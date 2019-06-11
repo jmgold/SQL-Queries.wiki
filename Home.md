@@ -86,6 +86,7 @@ This is my attempt to organize my various queries, updated as time allows.
 * [Random Sampling of Records](https://github.com/jmgold/SQL-Queries/blob/master/random%20sampling%20of%20records.sql)
 * [Recent Circ Transactions By PNumber](https://github.com/jmgold/SQL-Queries/blob/master/recent%20circ%20transaction%20by%20pnumber.sql)
 * [Record Counts](https://github.com/jmgold/SQL-Queries/blob/master/record%20count.sql)
+* [Record Ranges](https://github.com/jmgold/SQL-Queries/blob/master/record%20ranges.sql)
 * [Shelf List](https://github.com/jmgold/SQL-Queries/blob/master/shelf%20list.sql)
 * [Transit snapshot](https://github.com/jmgold/SQL-Queries/blob/master/in%20transit%20snapshot.sql)
 * [Unique Patron Checkouts](https://github.com/jmgold/SQL-Queries/blob/master/unique%20patron%20checkouts.sql)
