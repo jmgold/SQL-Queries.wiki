@@ -35,6 +35,7 @@ This is my attempt to organize my various queries, updated as time allows.
 * [Collection Development Item report with Relative Totals (YTD circ version)](https://github.com/jmgold/SQL-Queries/blob/master/collection%20dev%20item%20report%20with%20relative%20totals%20ytd.sql)
 * [Item Count By Location and Language](https://github.com/jmgold/SQL-Queries/blob/master/item%20count%20by%20location%20and%20language.sql)
 * [Purchase Alert With Orders](https://github.com/jmgold/SQL-Queries/blob/master/purchase%20alert%20with%20orders.sql)
+* [Purchase Alert without Local Holds](https://github.com/jmgold/SQL-Queries/blob/master/purchase%20alert%20without%20local%20holds.sql)
 * [Network-wide Stats Query On Review File](https://github.com/jmgold/SQL-Queries/blob/master/review%20file%20location%20count.sql)
 * [Top Requests List](https://github.com/jmgold/SQL-Queries/blob/master/top%20requests%20list.sql)
 
@@ -95,6 +96,7 @@ This is my attempt to organize my various queries, updated as time allows.
 * [User Permissions](https://github.com/jmgold/SQL-Queries/blob/master/user%20permissions.sql)
 * [Value Calculator](https://github.com/jmgold/SQL-Queries/blob/master/weekly%20value%20calculator.sql)
 * [View Outstanding Holds](https://github.com/jmgold/SQL-Queries/blob/master/view%20outstanding%20holds.sql)
+* [World Language Print Ownership](https://github.com/jmgold/SQL-Queries/blob/master/world%20language%20print%20ownership.sql)
 
 ## Queries for use with python automation script
 * [Python Script Template](https://github.com/jmgold/SQL-Queries/blob/master/python_script_template.py)
