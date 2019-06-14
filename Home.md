@@ -34,6 +34,7 @@ This is my attempt to organize my various queries, updated as time allows.
 * [Collection Development Item report with Relative totals (total circ version)](https://github.com/jmgold/SQL-Queries/blob/master/collection%20dev%20item%20report%20with%20relative%20totals.sql)
 * [Collection Development Item report with Relative Totals (YTD circ version)](https://github.com/jmgold/SQL-Queries/blob/master/collection%20dev%20item%20report%20with%20relative%20totals%20ytd.sql)
 * [Item Count By Location and Language](https://github.com/jmgold/SQL-Queries/blob/master/item%20count%20by%20location%20and%20language.sql)
+* [Periodical circulation counts by title](https://github.com/jmgold/SQL-Queries/blob/master/periodical%20circulation%20counts%20by%20title.sql)
 * [Purchase Alert With Orders](https://github.com/jmgold/SQL-Queries/blob/master/purchase%20alert%20with%20orders.sql)
 * [Purchase Alert without Local Holds](https://github.com/jmgold/SQL-Queries/blob/master/purchase%20alert%20without%20local%20holds.sql)
 * [Network-wide Stats Query On Review File](https://github.com/jmgold/SQL-Queries/blob/master/review%20file%20location%20count.sql)
