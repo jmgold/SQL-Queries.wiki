@@ -45,7 +45,7 @@ This is my attempt to organize my various queries, updated as time allows.
 * [ARIS Holdings by IType](https://github.com/jmgold/SQL-Queries/blob/master/aris%20holdings%20count%20by%20itype.sql)
 * [ARIS Holdings by Mat Type, Loc and IType](https://github.com/jmgold/SQL-Queries/blob/master/aris%20holdings%20count%20version%202.sql)
 * [Holdings By Status](https://github.com/jmgold/SQL-Queries/blob/master/holdings%20by%20status.sql)
-* [Holdings Profile](https://github.com/jmgold/SQL-Queries/blob/master/Holdings%20Profile.sql)
+* [Holdings Loc by IType](https://github.com/jmgold/SQL-Queries/blob/master/holdings%20loc%20by%20itype.sql)
 * [Items Added Loc By IType](https://github.com/jmgold/SQL-Queries/blob/master/items%20added%20loc%20by%20itype.sql)
 * [Magazine Count for ARIS](https://github.com/jmgold/SQL-Queries/blob/master/magazine%20count.sql)
 * [Magazine Count by Checkin](https://github.com/jmgold/SQL-Queries/blob/master/magazine%20count%20checkin.sql)
