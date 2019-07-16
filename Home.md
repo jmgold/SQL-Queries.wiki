@@ -69,6 +69,7 @@ This is my attempt to organize my various queries, updated as time allows.
 * [Collection Value By Location and IType](https://github.com/jmgold/SQL-Queries/blob/master/collection%20value%20by%20location%20and%20itype.sql)
 * [Comcat NCIP records](https://github.com/jmgold/SQL-Queries/blob/master/comcat%20records.sql)
 * [Count Scat Usage](https://github.com/jmgold/SQL-Queries/blob/master/count%20scat%20usage.sql)
+* [Current SQL activity](https://github.com/jmgold/SQL-Queries/blob/master/current%20sql%20activity.sql)
 * [Fine ranges](https://github.com/jmgold/SQL-Queries/blob/master/fine%20ranges.sql)
 * [Fund Summary](https://github.com/jmgold/SQL-Queries/blob/master/fund%20summary.sql)
 * [Invoice Summary](https://github.com/jmgold/SQL-Queries/blob/master/invoice%20summary.sql)
