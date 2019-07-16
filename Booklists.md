@@ -74,7 +74,9 @@ Booklist queries used for [the Minuteman Library Network Website](https://www.mi
 * [Dystopias](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/dystopias.sql)
 * [Elements](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/elements.sql)
 * [Kurt Cobain](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/nirvana.sql)
+* [Melville](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/Melville.sql)
 * [Mountaineering](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/mountaineering.sql)
+* [Murder](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/murder.sql)
 * [Paris Peace Conference](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/paris%20peace%20conference.sql)
 * [Pirates](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/pirates.sql)
 * [Poe](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/poe.sql)
@@ -88,6 +90,7 @@ Booklist queries used for [the Minuteman Library Network Website](https://www.mi
 * [Treaty of Versailles](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/treaty%20of%20versailles.sql)
 * [Victoria](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/victoria.sql)
 * [Walt Whitman](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/walt%20whitman.sql)
+* [Whales - Kids](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/whales_kids.sql)
 * [Women's Suffrage](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/suffrage.sql)
 * [Women's Suffrage - Kids](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/suffrage_kids.sql)
 
