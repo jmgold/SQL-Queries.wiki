@@ -90,6 +90,7 @@ Booklist queries used for [the Minuteman Library Network Website](https://www.mi
 * [To the Moon](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/to%20the%20moon.sql)
 * [Trains - Kids](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/trains_kids.sql)
 * [Treaty of Versailles](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/treaty%20of%20versailles.sql)
+* [Universe of Stories - Summer Reading 2019](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/universe%20of%20stories.sql)
 * [Victoria](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/victoria.sql)
 * [Walt Whitman](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/walt%20whitman.sql)
 * [Whales - Kids](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/whales_kids.sql)
