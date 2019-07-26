@@ -12,6 +12,7 @@ This is my attempt to organize my various queries, updated as time allows.
 * [Holds on Unavailable Titles](https://github.com/jmgold/SQL-Queries/blob/master/unavailable%20holds.sql)
 * [Items Attached to Multiple Bibs](https://github.com/jmgold/SQL-Queries/blob/master/items%20attached%20to%20multiple%20bibs.sql)
 * [Items Without Parents](https://github.com/jmgold/SQL-Queries/blob/master/items%20without%20parents.sql)
+* [Itype Mattype Mismatches](https://github.com/jmgold/SQL-Queries/blob/master/itype%20mattype%20mismatches.sql)
 * [Old Order Records](https://github.com/jmgold/SQL-Queries/blob/master/old%20order%20records.sql)
 * [On the Fly Records](https://github.com/jmgold/SQL-Queries/blob/master/on%20the%20fly%20records.sql)
 * [Online Patron Conversion Errors](https://github.com/jmgold/SQL-Queries/blob/master/online%20patron%20conversion%20errors.sql)
