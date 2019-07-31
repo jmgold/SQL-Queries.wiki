@@ -41,6 +41,7 @@ This is my attempt to organize my various queries, updated as time allows.
 * [Purchase Alert without Local Holds](https://github.com/jmgold/SQL-Queries/blob/master/purchase%20alert%20without%20local%20holds.sql)
 * [Network-wide Stats Query On Review File](https://github.com/jmgold/SQL-Queries/blob/master/review%20file%20location%20count.sql)
 * [Top Requests List](https://github.com/jmgold/SQL-Queries/blob/master/top%20requests%20list.sql)
+* [Underutilized Items](https://github.com/jmgold/SQL-Queries/blob/master/underutilized%20items.sql)
 
 ## Annual Reports
 * [Annual Items Added Summary](https://github.com/jmgold/SQL-Queries/blob/master/annual%20items%20added%20summary.sql)
