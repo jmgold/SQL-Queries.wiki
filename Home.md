@@ -35,8 +35,8 @@ This is my attempt to organize my various queries, updated as time allows.
     **NOTE** put results of two reports together by mattype columns
 * [Collection Development Item report with Relative totals (total circ version)](https://github.com/jmgold/SQL-Queries/blob/master/collection%20dev%20item%20report%20with%20relative%20totals.sql)
 * [Collection Development Item report with Relative Totals (YTD circ version)](https://github.com/jmgold/SQL-Queries/blob/master/collection%20dev%20item%20report%20with%20relative%20totals%20ytd.sql)
-* [High Utilization - Not Owned](https://github.com/jmgold/SQL-Queries/blob/master/not%20owned%20high%20utilization.sql)
-* [High Utilization - Owned]()
+* [High Utilization - Not Owned](https://github.com/jmgold/SQL-Queries/blob/master/high%20utilization%20-%20not%20owned.sql)
+* [High Utilization - Owned](https://github.com/jmgold/SQL-Queries/blob/master/high%20utilization%20-%20owned.sql)
 * [Item Count By Location and Language](https://github.com/jmgold/SQL-Queries/blob/master/item%20count%20by%20location%20and%20language.sql)
 * [Periodical circulation counts by title](https://github.com/jmgold/SQL-Queries/blob/master/periodical%20circulation%20counts%20by%20title.sql)
 * [Purchase Alert With Orders](https://github.com/jmgold/SQL-Queries/blob/master/purchase%20alert%20with%20orders.sql)
