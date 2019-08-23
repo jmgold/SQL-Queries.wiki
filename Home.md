@@ -38,6 +38,7 @@ This is my attempt to organize my various queries, updated as time allows.
 * [High Utilization - Not Owned](https://github.com/jmgold/SQL-Queries/blob/master/high%20utilization%20-%20not%20owned.sql)
 * [High Utilization - Owned](https://github.com/jmgold/SQL-Queries/blob/master/high%20utilization%20-%20owned.sql)
 * [Item Count By Location and Language](https://github.com/jmgold/SQL-Queries/blob/master/item%20count%20by%20location%20and%20language.sql)
+* [Missing Titles](https://github.com/jmgold/SQL-Queries/blob/master/missing%20titles.sql)
 * [Periodical circulation counts by title](https://github.com/jmgold/SQL-Queries/blob/master/periodical%20circulation%20counts%20by%20title.sql)
 * [Purchase Alert With Orders](https://github.com/jmgold/SQL-Queries/blob/master/purchase%20alert%20with%20orders.sql)
 * [Purchase Alert without Local Holds](https://github.com/jmgold/SQL-Queries/blob/master/purchase%20alert%20without%20local%20holds.sql)
@@ -107,6 +108,7 @@ This is my attempt to organize my various queries, updated as time allows.
 * [Value Calculator](https://github.com/jmgold/SQL-Queries/blob/master/weekly%20value%20calculator.sql)
 * [View Outstanding Holds](https://github.com/jmgold/SQL-Queries/blob/master/view%20outstanding%20holds.sql)
 * [World Language Print Ownership](https://github.com/jmgold/SQL-Queries/blob/master/world%20language%20print%20ownership.sql)
+* [X-Order Finder](https://github.com/jmgold/SQL-Queries/blob/master/x-order%20finder.sql)
 
 ## Queries for use with python automation script
 * [Python Script Template](https://github.com/jmgold/SQL-Queries/blob/master/python_script_template.py)
