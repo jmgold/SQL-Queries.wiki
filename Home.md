@@ -82,6 +82,7 @@ This is my attempt to organize my various queries, updated as time allows.
 * [Count Scat Usage](https://github.com/jmgold/SQL-Queries/blob/master/count%20scat%20usage.sql)
 * [Current SQL activity](https://github.com/jmgold/SQL-Queries/blob/master/current%20sql%20activity.sql)
 * [Edifact Usage](https://github.com/jmgold/SQL-Queries/blob/master/edifact%20usage.sql)
+* [Expiring Holds](https://github.com/jmgold/SQL-Queries/blob/master/expiring%20holds.sql)
 * [Fine ranges](https://github.com/jmgold/SQL-Queries/blob/master/fine%20ranges.sql)
 * [Fund Summary](https://github.com/jmgold/SQL-Queries/blob/master/fund%20summary.sql)
 * [Invoice Summary](https://github.com/jmgold/SQL-Queries/blob/master/invoice%20summary.sql)
