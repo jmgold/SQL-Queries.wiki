@@ -31,6 +31,7 @@ This is my attempt to organize my various queries, updated as time allows.
 * [Volume Fields That Should Not Be Used](https://github.com/jmgold/SQL-Queries/blob/master/volume%20field%20problems.sql)
 
 ## Collection Development Queries
+* [Age of Collection](https://github.com/jmgold/SQL-Queries/blob/master/age%20of%20collection.sql)
 * [Average Age of Collection By Scat](https://github.com/jmgold/SQL-Queries/blob/master/average%20age%20by%20scat.sql)
 * [Bibs with duplicate copies](https://github.com/jmgold/SQL-Queries/blob/master/bibs%20with%20multiple%20copies%20owned%20by%201%20library.sql)
 * [Collection Development by Language](https://github.com/jmgold/SQL-Queries/blob/master/collection%20dev%20by%20language.sql)
