@@ -87,6 +87,7 @@ This is my attempt to organize my various queries, updated as time allows.
 * [Expiring Holds](https://github.com/jmgold/SQL-Queries/blob/master/expiring%20holds.sql)
 * [Fine ranges](https://github.com/jmgold/SQL-Queries/blob/master/fine%20ranges.sql)
 * [Fund Summary](https://github.com/jmgold/SQL-Queries/blob/master/fund%20summary.sql)
+* [Holdings Crosstab By Location](https://github.com/jmgold/SQL-Queries/blob/master/holdings%20crosstab%20by%20location.sql)
 * [Invoice Summary](https://github.com/jmgold/SQL-Queries/blob/master/invoice%20summary.sql)
 * [Item Status Count](https://github.com/jmgold/SQL-Queries/blob/master/Item%20status%20count.sql)
 * [Items In Transit Snapshot](https://github.com/jmgold/SQL-Queries/blob/master/transit%20snapshot.sql)
