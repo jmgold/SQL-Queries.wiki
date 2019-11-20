@@ -78,6 +78,7 @@ Booklist queries used for [the Minuteman Library Network Website](https://www.mi
 * [90s Music](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/90s%20music.sql)
 * [Carnegie](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/carnegie.sql)
 * [A Christmas Carol](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/christmas%20carol.sql)
+* [Battle of the Bulge](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/battle%20of%20the%20bulge.sql)
 * [Berlin Wall](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/berlin%20wall.sql)
 * [Da Vinci](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/leonardo%20da%20vinci.sql)
 * [Day the Music Died](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/day%20the%20music%20died.sql)
