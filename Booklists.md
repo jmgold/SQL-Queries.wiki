@@ -101,6 +101,7 @@ Booklist queries used for [the Minuteman Library Network Website](https://www.mi
 * [Sketch Comedies](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/sketch%20comedy.sql)
 * [Social Networks](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/facebook.sql)
 * [To the Moon](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/to%20the%20moon.sql)
+* [Top Audiobooks of the Decade - Curated](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/Top%20audiobooks%20of%20decade.sql)
 * [Top Books of the Decade](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/Top%20books%20of%20decade.sql)
 * [Trains - Kids](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/trains_kids.sql)
 * [Treaty of Versailles](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/treaty%20of%20versailles.sql)
