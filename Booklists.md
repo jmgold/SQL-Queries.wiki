@@ -84,6 +84,7 @@ Booklist queries used for [the Minuteman Library Network Website](https://www.mi
 * [Da Vinci](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/leonardo%20da%20vinci.sql)
 * [Day the Music Died](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/day%20the%20music%20died.sql)
 * [D-Day](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/d%20day.sql)
+* [Drinks and Prohibition](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/drinks%20and%20prohibition.sql)
 * [Dystopias](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/dystopias.sql)
 * [Elements](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/elements.sql)
 * [Gandhi](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/gandhi.sql)
