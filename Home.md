@@ -35,6 +35,7 @@ This is my attempt to organize my various queries, updated as time allows.
 * [Age of Collection](https://github.com/jmgold/SQL-Queries/blob/master/age%20of%20collection.sql)
 * [Average Age of Collection By Scat](https://github.com/jmgold/SQL-Queries/blob/master/average%20age%20by%20scat.sql)
 * [Bibs with duplicate copies](https://github.com/jmgold/SQL-Queries/blob/master/bibs%20with%20multiple%20copies%20owned%20by%201%20library.sql)
+* [Collection Development by Call Number Range](https://github.com/jmgold/SQL-Queries/blob/master/call%20number%20range%20-%20collection%20development.sql)
 * [Collection Development by Language](https://github.com/jmgold/SQL-Queries/blob/master/collection%20dev%20by%20language.sql)
 * [Collection Development by SCAT](https://github.com/jmgold/SQL-Queries/blob/master/collection%20dev%20Scat%20by%20time.sql)
 * [Cost Per Circ](https://github.com/jmgold/SQL-Queries/blob/master/average%20item%20price.sql) 
