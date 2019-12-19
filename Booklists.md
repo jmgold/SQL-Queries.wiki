@@ -88,6 +88,7 @@ Booklist queries used for [the Minuteman Library Network Website](https://www.mi
 * [Dystopias](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/dystopias.sql)
 * [Elements](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/elements.sql)
 * [Gandhi](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/gandhi.sql)
+* [George III I Know Him](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/george%20iii.sql)
 * [Internet](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/internet.sql)
 * [Kurt Cobain](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/nirvana.sql)
 * [Melville](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/Melville.sql)
