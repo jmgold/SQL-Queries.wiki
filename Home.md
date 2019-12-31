@@ -29,6 +29,7 @@ This is my attempt to organize my various queries, updated as time allows.
 * [Too Many Renewals](https://github.com/jmgold/SQL-Queries/blob/master/too%20many%20renewals.sql)
 * [Unused iTypes](https://github.com/jmgold/SQL-Queries/blob/master/Unused%20itypes.sql)
 * [unused pTypes](https://github.com/jmgold/SQL-Queries/blob/master/Unused%20ptypes.sql)
+* [User Settings](https://github.com/jmgold/SQL-Queries/blob/master/user%20settings.sql)
 * [Volume Fields That Should Not Be Used](https://github.com/jmgold/SQL-Queries/blob/master/volume%20field%20problems.sql)
 
 ## Collection Development Queries
