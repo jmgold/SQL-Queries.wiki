@@ -29,6 +29,7 @@ Booklist queries used for [the Minuteman Library Network Website](https://www.mi
 ## Annual/Seasonal Lists
 * [Banned Books Week](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/banned%20books%20week.sql)
 * [Birthdays-January](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/jan%20birthdays.sql)
+* [Birthdays-February](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/feb%20birthdays.sql)
 * [Birthdays-September](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/sept%20birthdays.sql)
 * [Birthdays-October](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/oct%20birthdays.sql)
 * [Birthdays-November](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/nov%20birthdays.sql)
