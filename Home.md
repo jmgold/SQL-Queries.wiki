@@ -11,6 +11,7 @@ This is my attempt to organize my various queries, updated as time allows.
 * [Duplicate Bib Records (By Index)](https://github.com/jmgold/SQL-Queries/blob/master/duplicate%20records%20by%20index%20i.sql)
 * [Duplicate Patron Records (by Name and bdate)](https://github.com/jmgold/SQL-Queries/blob/master/duplicate%20patron%20records%20by%20name%20and%20bdate.sql)
 * [False Holdshelf status](https://github.com/jmgold/SQL-Queries/blob/master/False%20holdshelf%20status.sql)
+* [Fund Encumbrance Audit](https://github.com/jmgold/SQL-Queries/blob/master/fund%20encumbrance%20audit.sql)
 * [Fund Expenditure Audit](https://github.com/jmgold/SQL-Queries/blob/master/expenditure%20audit.sql)
 * [Holds on Unavailable Titles](https://github.com/jmgold/SQL-Queries/blob/master/unavailable%20holds.sql)
 * [Items Attached to Multiple Bibs](https://github.com/jmgold/SQL-Queries/blob/master/items%20attached%20to%20multiple%20bibs.sql)
