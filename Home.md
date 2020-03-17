@@ -84,6 +84,7 @@ This is my attempt to organize my various queries, updated as time allows.
 * [Check digit function](https://github.com/jmgold/SQL-Queries/blob/master/rec2check.sql)
 * [Checkin Box Export](https://github.com/jmgold/SQL-Queries/blob/master/checkin%20box%20export.sql)
 * [Checkouts By Library, Format and Fines](https://github.com/jmgold/SQL-Queries/blob/master/checkouts%20by%20library%20format%20and%20fines.sql)
+* [Checkout Location By Checkin Location](https://github.com/jmgold/SQL-Queries/blob/master/Custom%20reports%20site/checkin%20location%20by%20checkout%20location.sql)
 * [Collection Value By Location and IType](https://github.com/jmgold/SQL-Queries/blob/master/collection%20value%20by%20location%20and%20itype.sql)
 * [Comcat NCIP records](https://github.com/jmgold/SQL-Queries/blob/master/comcat%20records.sql)
 * [Count Scat Usage](https://github.com/jmgold/SQL-Queries/blob/master/count%20scat%20usage.sql)
