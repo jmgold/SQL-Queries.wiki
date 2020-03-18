@@ -128,6 +128,7 @@ This is my attempt to organize my various queries, updated as time allows.
 * [Users with SierraWeb option enabled](https://github.com/jmgold/SQL-Queries/blob/master/user%20with%20sierraweb%20permission.sql)
 * [User Permissions](https://github.com/jmgold/SQL-Queries/blob/master/user%20permissions.sql)
 * [Value Calculator](https://github.com/jmgold/SQL-Queries/blob/master/weekly%20value%20calculator.sql)
+* [Vendor Stats](https://github.com/jmgold/SQL-Queries/blob/master/Custom%20reports%20site/vendor%20stats.sql)
 * [View Outstanding Holds](https://github.com/jmgold/SQL-Queries/blob/master/view%20outstanding%20holds.sql)
 * [World Language Print Ownership](https://github.com/jmgold/SQL-Queries/blob/master/world%20language%20print%20ownership.sql)
 * [X-Order Finder](https://github.com/jmgold/SQL-Queries/blob/master/x-order%20finder.sql)
