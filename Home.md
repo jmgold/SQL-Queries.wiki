@@ -99,6 +99,7 @@ This is my attempt to organize my various queries, updated as time allows.
 * [Item Status Count](https://github.com/jmgold/SQL-Queries/blob/master/Item%20status%20count.sql)
 * [Items In Transit Snapshot](https://github.com/jmgold/SQL-Queries/blob/master/transit%20snapshot.sql)
 * [Last Issue Received](https://github.com/jmgold/SQL-Queries/blob/master/last%20issue%20received.sql)
+* [Library Transit Counts](https://github.com/jmgold/SQL-Queries/blob/master/library%20transit%20counts.sql)
 * [Loan Rule Snapshot](https://github.com/jmgold/SQL-Queries/blob/master/loan%20rule%20snapshot.sql)
 * [Loan Rule Snapshot with blocked patron stats](https://github.com/jmgold/SQL-Queries/blob/master/loan%20rule%20snapshot%20stats.sql)
 * [Loan Rule Snapshot by Checkout](https://github.com/jmgold/SQL-Queries/blob/master/loan%20rule%20snapshot%20by%20checkout.sql)
