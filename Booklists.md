@@ -2,6 +2,7 @@ Booklist queries used for [the Minuteman Library Network Website](https://www.mi
 
 ## Permanent lists
 * [Books About Books](https://github.com/jmgold/SQL-Queries/blob/master/books%20about%20books.sql)
+* [Books You Missed](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/books%20you%20missed.sql)
 * [Coming Soon Books](https://github.com/jmgold/SQL-Queries/blob/master/coming%20soon%20books.sql)
 * [Coming Soon Video](https://github.com/jmgold/SQL-Queries/blob/master/coming%20soon%20video.sql)
 * [Cookbooks](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/cookbooks.sql)
@@ -33,6 +34,8 @@ Booklist queries used for [the Minuteman Library Network Website](https://www.mi
 * [Birthdays-March](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/mar%20birthdays.sql)
 * [Birthdays-April](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/apr%20birthdays.sql)
 * [Birthdays-May](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/may%20birthdays.sql)
+* [Birthdays-June](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/jun%20birthdays.sql)
+* [Birthdays-July](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/jul%20birthdays.sql)
 * [Birthdays-September](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/sept%20birthdays.sql)
 * [Birthdays-October](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/oct%20birthdays.sql)
 * [Birthdays-November](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/nov%20birthdays.sql)
